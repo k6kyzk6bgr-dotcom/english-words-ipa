@@ -1,4 +1,5 @@
 // EnglishWords - build trigger 2026-12-22
+// Retrigger after run 6 runner capacity failure 2026-12-22 20:44
 import SwiftUI
 
 @main

@@ -64,7 +64,7 @@ final class AppStore: ObservableObject {
         }
         var request = URLRequest(url: url)
         let key = UserDefaults.standard.string(forKey: "apiKey") ?? ""
-        if !key.isEmpty { request.setValue(key, forKeyHeaderField: "X-Api-Key") }
+        if !key.isEmpty { request.setValue(key, forHTTPHeaderField: "X-Api-Key") }
         URLSession.shared.dataTask(with: request) { [weak self] data, _, error in
             guard let self = self else { return }
             DispatchQueue.main.async {

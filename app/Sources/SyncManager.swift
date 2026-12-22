@@ -27,7 +27,7 @@ enum SyncManager {
 
         var getRequest = URLRequest(url: url)
         getRequest.httpMethod = "GET"
-        if !key.isEmpty { getRequest.setValue(key, forKeyHeaderField: "X-Api-Key") }
+        if !key.isEmpty { getRequest.setValue(key, forHTTPHeaderField: "X-Api-Key") }
 
         URLSession.shared.dataTask(with: getRequest) { data, response, error in
             DispatchQueue.main.async {
@@ -58,8 +58,8 @@ enum SyncManager {
                              completion: @escaping (String) -> Void) {
         var request = URLRequest(url: url)
         request.httpMethod = "PUT"
-        request.setValue("application/json", forKeyHeaderField: "Content-Type")
-        if !key.isEmpty { request.setValue(key, forKeyHeaderField: "X-Api-Key") }
+        request.setValue("application/json", forHTTPHeaderField: "Content-Type")
+        if !key.isEmpty { request.setValue(key, forHTTPHeaderField: "X-Api-Key") }
         let encoder = DateCoding.encoder()
         let envelope = SyncEnvelope(updatedAt: Date(),
                                     data: SyncData(records: Array(store.progress.values)),

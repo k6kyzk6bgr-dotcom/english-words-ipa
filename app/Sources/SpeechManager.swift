@@ -1,6 +1,7 @@
 import Foundation
 import AVFoundation
 import Speech
+import Combine
 
 /// 单词本地语音识别粗判：SFSpeechRecognizer en-GB，识别文本与目标词比对打分。
 final class SpeechManager: ObservableObject {

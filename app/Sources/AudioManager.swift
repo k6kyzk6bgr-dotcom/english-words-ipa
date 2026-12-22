@@ -1,5 +1,6 @@
 import Foundation
 import AVFoundation
+import Combine
 
 /// 发音：优先云端音频缓存（设置里填 URL 模板，{word} 占位），没有就用英式 TTS。
 /// 缓存策略：预下载未来 10 课，保留最近 5 课自动清理，错词本永久保留。
@@ -81,7 +82,7 @@ final class AudioManager: NSObject, ObservableObject {
         if FileManager.default.fileExists(atPath: file.path) { return }
         var request = URLRequest(url: url)
         let key = UserDefaults.standard.string(forKey: "apiKey") ?? ""
-        if !key.isEmpty { request.setValue(key, forKeyHeaderField: "X-Api-Key") }
+        if !key.isEmpty { request.setValue(key, forHTTPHeaderField: "X-Api-Key") }
         URLSession.shared.dataTask(with: request) { data, response, _ in
             guard let data = data, !data.isEmpty,
                   let http = response as? HTTPURLResponse, http.statusCode == 200 else { return }

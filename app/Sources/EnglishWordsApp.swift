@@ -1,3 +1,4 @@
+// EnglishWords - build trigger 2026-12-22
 import SwiftUI
 
 @main

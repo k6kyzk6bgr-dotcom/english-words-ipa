@@ -1,9 +1,9 @@
 # Build info
 
 - status: success
-- run: 14
-- commit: 9a8f86e71417386cb4489796d215a1fc5c4cf46c
-- release_tag: ipa-14
-- ipa_bytes: 9116895
-- ipa_sha256: 21f22406ca5778f0978fa02d94b49a5e2dbd2f9b7b56f4c60b6fe9cc9666133b
+- run: 15
+- commit: 7d87c473ef3af894f760a84351159b87f9509788
+- release_tag: ipa-15
+- ipa_bytes: 10836722
+- ipa_sha256: 893f99942e88a79dd440f8517932e798c362bba790de3ded904f4a37ad593de5
 - icon_pixels: 1024x1024

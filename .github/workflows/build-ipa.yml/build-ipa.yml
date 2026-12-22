@@ -1,0 +1,102 @@
+name: Build unsigned IPA
+
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "app/**"
+      - "project.yml"
+      - ".github/workflows/build-ipa.yml"
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: macos-14
+    steps:
+      - uses: actions/checkout@v4
+      - name: Restore app icon (stored as base64 text)
+        run: |
+          base64 -D -i app/icon-1024.png.b64 -o app/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+          file app/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+          sips -g pixelWidth -g pixelHeight app/Assets.xcassets/AppIcon.appiconset/icon-1024.png
+      - name: Install XcodeGen
+        run: brew install xcodegen
+      - name: Generate Xcode project
+        run: xcodegen generate
+      - name: Build (unsigned)
+        run: |
+          set -o pipefail
+          xcodebuild \
+            -project EnglishWords.xcodeproj \
+            -scheme EnglishWords \
+            -configuration Release \
+            -sdk iphoneos \
+            -derivedDataPath build \
+            CODE_SIGNING_ALLOWED=NO \
+            CODE_SIGNING_REQUIRED=NO \
+            CODE_SIGN_IDENTITY="" \
+            build 2>&1 | tee build.log
+      - name: Package IPA
+        run: |
+          APP_PATH=$(find build/Build/Products/Release-iphoneos -maxdepth 1 -name "*.app" | head -n 1)
+          echo "App: $APP_PATH"
+          test -n "$APP_PATH"
+          rm -rf Payload EnglishWords.ipa
+          mkdir Payload
+          cp -R "$APP_PATH" Payload/
+          zip -r EnglishWords.ipa Payload
+          ls -lh EnglishWords.ipa
+      - name: Upload IPA artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: EnglishWords-unsigned-ipa
+          path: EnglishWords.ipa
+          if-no-files-found: error
+      - name: Publish IPA to Release and write build info
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TAG="ipa-${{ github.run_number }}"
+          BYTES=$(stat -f%z EnglishWords.ipa)
+          SHA=$(shasum -a 256 EnglishWords.ipa | awk '{print $1}')
+          ICON_W=$(sips -g pixelWidth app/Assets.xcassets/AppIcon.appiconset/icon-1024.png | awk '/pixelWidth/{print $2}')
+          ICON_H=$(sips -g pixelHeight app/Assets.xcassets/AppIcon.appiconset/icon-1024.png | awk '/pixelHeight/{print $2}')
+          gh release create "$TAG" EnglishWords.ipa \
+            --title "英语背词 IPA #${{ github.run_number }}" \
+            --notes "未签名 IPA，下载后用 BariStore 自签安装。大小 ${BYTES} bytes，SHA256 ${SHA}"
+          {
+            echo "# Build info"
+            echo ""
+            echo "- status: success"
+            echo "- run: ${{ github.run_number }}"
+            echo "- commit: ${{ github.sha }}"
+            echo "- release_tag: $TAG"
+            echo "- ipa_bytes: $BYTES"
+            echo "- ipa_sha256: $SHA"
+            echo "- icon_pixels: ${ICON_W}x${ICON_H}"
+          } > BUILD-INFO.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add BUILD-INFO.md
+          git commit -m "Build info #${{ github.run_number }} [skip ci]"
+          git push origin HEAD:main
+      - name: On failure, commit build log tail
+        if: failure()
+        run: |
+          {
+            echo "# Build log (failure)"
+            echo ""
+            echo "- run: ${{ github.run_number }}"
+            echo "- commit: ${{ github.sha }}"
+            echo ""
+            echo '```'
+            if [ -f build.log ]; then grep -E "error:|warning:|BUILD FAILED|The following build commands failed" build.log | head -n 200; echo "--- tail ---"; tail -n 200 build.log; else echo "no build.log (failed before build step)"; fi
+            echo '```'
+          } > BUILD-LOG.md
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add BUILD-LOG.md
+          git commit -m "Build log #${{ github.run_number }} [skip ci]" || exit 0
+          git push origin HEAD:main

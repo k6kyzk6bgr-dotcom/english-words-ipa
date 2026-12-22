@@ -1,15 +1,17 @@
 # 英语背词 IPA 安装说明
 
-## 现状
-源码、词库、同步服务、打包流水线全部就绪。本机是 Linux 无 Xcode，IPA 需在 GitHub Actions macOS runner 编译；Muse 的 GitHub App 无建仓权限（实测 403），需老大建一个空仓库后我推代码自动编译。
+## 现状（2026-12-22）
+源码已推送到本仓库（main）。Muse 的 GitHub App 没有 workflows 权限，无法创建 `.github/workflows/build-ipa.yml`（实测两种 API 均 403），需要老大在 GitHub 网页手动建这一个文件，建好即自动触发编译。
 
-## 老大只需做一步（约1分钟）
-1. GitHub 新建仓库 `english-words-ipa`（Private，不要勾 README 初始化）
-2. 在 Muse 的 GitHub 连接里把这个仓库勾选授权
-3. 告诉大肥鱼「仓库建好了」，我推代码 → Actions 自动编译 → 下载 EnglishWords.ipa 给你
+## 老大手动建 workflow（约2分钟，只做一次）
+1. 打开仓库 → Add file → Create new file
+2. 文件名输入 `.github/workflows/build-ipa.yml`（斜杠会自动建目录）
+3. 把大肥鱼发的那段 YAML 全文粘贴进去 → Commit changes
+4. 编译自动开始（约5-10分钟）；成功后仓库 Releases 里有「英语背词 IPA #N」，附件 EnglishWords.ipa
+5. 以后改代码大肥鱼推送即自动重编译，不用再手动
 
 ## 拿到 IPA 后自签
-BariStore 导入 EnglishWords.ipa → 用你的免费 ID 签名安装（占1个名额，7天续签，和 LC/Spotify 一起续）。桌面图标：天空蓝鲸鱼娘。
+iPhone 上从 Release 下载 EnglishWords.ipa → 分享/导入 BariStore → 用免费 ID 签名安装（占1个名额，7天续签，和 LC/Spotify 一起续）。桌面图标：天空蓝鲸鱼娘，显示名「英语背词」。
 
 ## 同步配置（可选，不配也能离线背）
 App 设置里填服务器地址+密钥后开启同步；服务器在 server/（零依赖 Node，API_KEY 环境变量）。不填则纯本地+内置词库+英式TTS，功能完整。

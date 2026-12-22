@@ -1,0 +1,3245 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": 1,
+      "title": "主题：打招呼、道歉、确认东西是谁的",
+      "words": [
+        {
+          "word": "excuse",
+          "ipa": "/ɪkˈskjuːz/",
+          "meaning": "原谅；打扰一下",
+          "example": "Excuse me, please. 打扰一下。"
+        },
+        {
+          "word": "me",
+          "ipa": "/miː/",
+          "meaning": "我（宾格）",
+          "example": "Help me, please. 请帮我。"
+        },
+        {
+          "word": "yes",
+          "ipa": "/jes/",
+          "meaning": "是的",
+          "example": "Yes, it is. 是的。"
+        },
+        {
+          "word": "is",
+          "ipa": "/ɪz/",
+          "meaning": "是",
+          "example": "It is a cat. 它是一只猫。"
+        },
+        {
+          "word": "this",
+          "ipa": "/ðɪs/",
+          "meaning": "这个",
+          "example": "This is my phone. 这是我的手机。"
+        },
+        {
+          "word": "your",
+          "ipa": "/jɔː/",
+          "meaning": "你的",
+          "example": "Your bag is big. 你的包很大。"
+        },
+        {
+          "word": "handbag",
+          "ipa": "/ˈhændbæɡ/",
+          "meaning": "手提包",
+          "example": "Her handbag is red. 她的手提包是红色的。"
+        },
+        {
+          "word": "pardon",
+          "ipa": "/ˈpɑːdn/",
+          "meaning": "请再说一遍",
+          "example": "Pardon? 请再说一遍？"
+        },
+        {
+          "word": "it",
+          "ipa": "/ɪt/",
+          "meaning": "它",
+          "example": "It is small. 它很小。"
+        },
+        {
+          "word": "thank you",
+          "ipa": "/ˈθæŋk juː/",
+          "meaning": "谢谢你",
+          "example": "Thank you very much. 非常感谢。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Excuse me!",
+          "zh": "打扰一下！"
+        },
+        {
+          "en": "Is this your handbag?",
+          "zh": "这是你的手提包吗？"
+        },
+        {
+          "en": "Yes, it is.",
+          "zh": "是的，它是。"
+        },
+        {
+          "en": "No, it isn't.",
+          "zh": "不，它不是。"
+        },
+        {
+          "en": "Is this your phone?",
+          "zh": "这是你的手机吗？"
+        },
+        {
+          "en": "Pardon?",
+          "zh": "请再说一遍？"
+        },
+        {
+          "en": "This is my book.",
+          "zh": "这是我的书。"
+        },
+        {
+          "en": "Thank you very much.",
+          "zh": "非常感谢。"
+        },
+        {
+          "en": "It is not my bag.",
+          "zh": "这不是我的包。"
+        },
+        {
+          "en": "Excuse me, is this your coat?",
+          "zh": "打扰一下，这是你的外套吗？"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "主题：物主代词 my / your / his / her",
+      "words": [
+        {
+          "word": "my",
+          "ipa": "/maɪ/",
+          "meaning": "我的",
+          "example": "My name is Zane. 我的名字叫 Zane。"
+        },
+        {
+          "word": "his",
+          "ipa": "/hɪz/",
+          "meaning": "他的",
+          "example": "His job is hard. 他的工作很辛苦。"
+        },
+        {
+          "word": "her",
+          "ipa": "/hɜː/",
+          "meaning": "她的",
+          "example": "Her cat is cute. 她的猫很可爱。"
+        },
+        {
+          "word": "pen",
+          "ipa": "/pen/",
+          "meaning": "钢笔",
+          "example": "This pen is mine. 这支笔是我的。"
+        },
+        {
+          "word": "pencil",
+          "ipa": "/ˈpensl/",
+          "meaning": "铅笔",
+          "example": "A pencil is cheap. 铅笔很便宜。"
+        },
+        {
+          "word": "book",
+          "ipa": "/bʊk/",
+          "meaning": "书",
+          "example": "I read a book. 我读一本书。"
+        },
+        {
+          "word": "watch",
+          "ipa": "/wɒtʃ/",
+          "meaning": "手表",
+          "example": "My watch is new. 我的手表是新的。"
+        },
+        {
+          "word": "coat",
+          "ipa": "/kəʊt/",
+          "meaning": "外套",
+          "example": "Her coat is warm. 她的外套很暖和。"
+        },
+        {
+          "word": "dress",
+          "ipa": "/dres/",
+          "meaning": "连衣裙",
+          "example": "The dress is pretty. 这条裙子很漂亮。"
+        },
+        {
+          "word": "skirt",
+          "ipa": "/skɜːt/",
+          "meaning": "短裙",
+          "example": "Her skirt is blue. 她的短裙是蓝色的。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Is this your pen?",
+          "zh": "这是你的钢笔吗？"
+        },
+        {
+          "en": "No, it is not my pen.",
+          "zh": "不，这不是我的钢笔。"
+        },
+        {
+          "en": "It is his pen.",
+          "zh": "这是他的钢笔。"
+        },
+        {
+          "en": "Is that her book?",
+          "zh": "那是她的书吗？"
+        },
+        {
+          "en": "Yes, it is her book.",
+          "zh": "是的，这是她的书。"
+        },
+        {
+          "en": "My watch is old.",
+          "zh": "我的手表旧了。"
+        },
+        {
+          "en": "Her coat is red.",
+          "zh": "她的外套是红色的。"
+        },
+        {
+          "en": "His name is Tom.",
+          "zh": "他的名字叫 Tom。"
+        },
+        {
+          "en": "This is my dress.",
+          "zh": "这是我的连衣裙。"
+        },
+        {
+          "en": "Is it your skirt or her skirt?",
+          "zh": "这是你的短裙还是她的？"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "主题：Sorry 道歉 + 寄存处取东西",
+      "words": [
+        {
+          "word": "sorry",
+          "ipa": "/ˈsɒri/",
+          "meaning": "对不起",
+          "example": "Sorry, I am late. 对不起，我迟到了。"
+        },
+        {
+          "word": "sir",
+          "ipa": "/sɜː/",
+          "meaning": "先生",
+          "example": "Good morning, sir. 早上好，先生。"
+        },
+        {
+          "word": "cloakroom",
+          "ipa": "/ˈkləʊkruːm/",
+          "meaning": "衣帽间；寄存处",
+          "example": "The cloakroom is there. 寄存处在那边。"
+        },
+        {
+          "word": "umbrella",
+          "ipa": "/ʌmˈbrelə/",
+          "meaning": "雨伞",
+          "example": "Take your umbrella. 带上你的雨伞。"
+        },
+        {
+          "word": "please",
+          "ipa": "/pliːz/",
+          "meaning": "请",
+          "example": "Sit down, please. 请坐。"
+        },
+        {
+          "word": "here",
+          "ipa": "/hɪə/",
+          "meaning": "这里",
+          "example": "Come here. 到这里来。"
+        },
+        {
+          "word": "ticket",
+          "ipa": "/ˈtɪkɪt/",
+          "meaning": "票",
+          "example": "My ticket is here. 我的票在这里。"
+        },
+        {
+          "word": "number",
+          "ipa": "/ˈnʌmbə/",
+          "meaning": "号码",
+          "example": "What is your number? 你的号码是多少？"
+        },
+        {
+          "word": "five",
+          "ipa": "/faɪv/",
+          "meaning": "五",
+          "example": "Five cats are here. 这里有五只猫。"
+        },
+        {
+          "word": "goodbye",
+          "ipa": "/ˌɡʊdˈbaɪ/",
+          "meaning": "再见",
+          "example": "Goodbye, see you. 再见，回头见。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Sorry, sir.",
+          "zh": "对不起，先生。"
+        },
+        {
+          "en": "My umbrella, please.",
+          "zh": "请给我我的雨伞。"
+        },
+        {
+          "en": "Here is my ticket.",
+          "zh": "这是我的票。"
+        },
+        {
+          "en": "Number five.",
+          "zh": "五号。"
+        },
+        {
+          "en": "Here you are.",
+          "zh": "给你。"
+        },
+        {
+          "en": "Thank you, sir.",
+          "zh": "谢谢您，先生。"
+        },
+        {
+          "en": "Is this your umbrella?",
+          "zh": "这是你的雨伞吗？"
+        },
+        {
+          "en": "No, it is not mine.",
+          "zh": "不，这不是我的。"
+        },
+        {
+          "en": "Sorry, that is my ticket.",
+          "zh": "不好意思，那是我的票。"
+        },
+        {
+          "en": "Goodbye! See you tomorrow.",
+          "zh": "再见！明天见。"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "主题：a / an + 常见物品",
+      "words": [
+        {
+          "word": "suit",
+          "ipa": "/suːt/",
+          "meaning": "西装",
+          "example": "His suit is black. 他的西装是黑色的。"
+        },
+        {
+          "word": "school",
+          "ipa": "/skuːl/",
+          "meaning": "学校",
+          "example": "The school is big. 这所学校很大。"
+        },
+        {
+          "word": "teacher",
+          "ipa": "/ˈtiːtʃə/",
+          "meaning": "老师",
+          "example": "She is a teacher. 她是一名老师。"
+        },
+        {
+          "word": "son",
+          "ipa": "/sʌn/",
+          "meaning": "儿子",
+          "example": "His son is young. 他的儿子很年轻。"
+        },
+        {
+          "word": "daughter",
+          "ipa": "/ˈdɔːtə/",
+          "meaning": "女儿",
+          "example": "Her daughter is cute. 她的女儿很可爱。"
+        },
+        {
+          "word": "apple",
+          "ipa": "/ˈæpl/",
+          "meaning": "苹果",
+          "example": "An apple a day. 一天一个苹果。"
+        },
+        {
+          "word": "egg",
+          "ipa": "/eɡ/",
+          "meaning": "鸡蛋",
+          "example": "I eat an egg. 我吃一个鸡蛋。"
+        },
+        {
+          "word": "orange",
+          "ipa": "/ˈɒrɪndʒ/",
+          "meaning": "橙子；橙色",
+          "example": "An orange is sweet. 橙子很甜。"
+        },
+        {
+          "word": "car",
+          "ipa": "/kɑː/",
+          "meaning": "汽车",
+          "example": "A car is fast. 汽车很快。"
+        },
+        {
+          "word": "house",
+          "ipa": "/haʊs/",
+          "meaning": "房子",
+          "example": "A house is expensive. 房子很贵。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "It is a suit.",
+          "zh": "这是一套西装。"
+        },
+        {
+          "en": "It is an umbrella.",
+          "zh": "这是一把雨伞。"
+        },
+        {
+          "en": "She is a teacher.",
+          "zh": "她是一名老师。"
+        },
+        {
+          "en": "He is a student.",
+          "zh": "他是一名学生。"
+        },
+        {
+          "en": "Is it an apple?",
+          "zh": "这是一个苹果吗？"
+        },
+        {
+          "en": "No, it is an orange.",
+          "zh": "不，这是一个橙子。"
+        },
+        {
+          "en": "This is a car.",
+          "zh": "这是一辆汽车。"
+        },
+        {
+          "en": "That is a house.",
+          "zh": "那是一栋房子。"
+        },
+        {
+          "en": "It is an egg.",
+          "zh": "这是一个鸡蛋。"
+        },
+        {
+          "en": "Is she your daughter?",
+          "zh": "她是你的女儿吗？"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "主题：见面打招呼 Nice to meet you",
+      "words": [
+        {
+          "word": "nice",
+          "ipa": "/naɪs/",
+          "meaning": "美好的；友善的",
+          "example": "She is nice. 她人很好。"
+        },
+        {
+          "word": "meet",
+          "ipa": "/miːt/",
+          "meaning": "遇见",
+          "example": "Nice to meet you. 很高兴认识你。"
+        },
+        {
+          "word": "morning",
+          "ipa": "/ˈmɔːnɪŋ/",
+          "meaning": "早晨",
+          "example": "Good morning! 早上好！"
+        },
+        {
+          "word": "new",
+          "ipa": "/njuː/",
+          "meaning": "新的",
+          "example": "A new phone. 一部新手机。"
+        },
+        {
+          "word": "student",
+          "ipa": "/ˈstjuːdnt/",
+          "meaning": "学生",
+          "example": "I am a student. 我是一名学生。"
+        },
+        {
+          "word": "French",
+          "ipa": "/frentʃ/",
+          "meaning": "法国的；法语",
+          "example": "She is French. 她是法国人。"
+        },
+        {
+          "word": "German",
+          "ipa": "/ˈdʒɜːmən/",
+          "meaning": "德国的；德语",
+          "example": "He is German. 他是德国人。"
+        },
+        {
+          "word": "Japanese",
+          "ipa": "/ˌdʒæpəˈniːz/",
+          "meaning": "日本的；日语",
+          "example": "Japanese food is good. 日本食物很好吃。"
+        },
+        {
+          "word": "Korean",
+          "ipa": "/kəˈriːən/",
+          "meaning": "韩国的；韩语",
+          "example": "She speaks Korean. 她说韩语。"
+        },
+        {
+          "word": "Chinese",
+          "ipa": "/ˌtʃaɪˈniːz/",
+          "meaning": "中国的；中文",
+          "example": "I am Chinese. 我是中国人。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Good morning!",
+          "zh": "早上好！"
+        },
+        {
+          "en": "This is my friend.",
+          "zh": "这是我的朋友。"
+        },
+        {
+          "en": "Nice to meet you.",
+          "zh": "很高兴认识你。"
+        },
+        {
+          "en": "I am a new student.",
+          "zh": "我是一名新学生。"
+        },
+        {
+          "en": "Are you Chinese?",
+          "zh": "你是中国人吗？"
+        },
+        {
+          "en": "Yes, I am.",
+          "zh": "是的，我是。"
+        },
+        {
+          "en": "She is Japanese.",
+          "zh": "她是日本人。"
+        },
+        {
+          "en": "He is not German.",
+          "zh": "他不是德国人。"
+        },
+        {
+          "en": "What is your name?",
+          "zh": "你叫什么名字？"
+        },
+        {
+          "en": "My name is Zane.",
+          "zh": "我的名字叫 Zane。"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "主题：What make is it? 问品牌/型号",
+      "words": [
+        {
+          "word": "make",
+          "ipa": "/meɪk/",
+          "meaning": "品牌；制造",
+          "example": "What make is it? 它是什么牌子？"
+        },
+        {
+          "word": "Swedish",
+          "ipa": "/ˈswiːdɪʃ/",
+          "meaning": "瑞典的",
+          "example": "A Swedish car. 一辆瑞典车。"
+        },
+        {
+          "word": "English",
+          "ipa": "/ˈɪŋɡlɪʃ/",
+          "meaning": "英国的；英语",
+          "example": "I learn English. 我学英语。"
+        },
+        {
+          "word": "American",
+          "ipa": "/əˈmerɪkən/",
+          "meaning": "美国的",
+          "example": "An American film. 一部美国电影。"
+        },
+        {
+          "word": "Italian",
+          "ipa": "/ɪˈtæliən/",
+          "meaning": "意大利的",
+          "example": "Italian food is nice. 意大利食物很好吃。"
+        },
+        {
+          "word": "Volvo",
+          "ipa": "/ˈvɒlvəʊ/",
+          "meaning": "沃尔沃（品牌）",
+          "example": "It is a Volvo. 它是一辆沃尔沃。"
+        },
+        {
+          "word": "Peugeot",
+          "ipa": "/ˈpɜːʒəʊ/",
+          "meaning": "标致（品牌）",
+          "example": "A Peugeot car. 一辆标致车。"
+        },
+        {
+          "word": "Mercedes",
+          "ipa": "/məˈseɪdiːz/",
+          "meaning": "梅赛德斯/奔驰",
+          "example": "His Mercedes is new. 他的奔驰是新的。"
+        },
+        {
+          "word": "Toyota",
+          "ipa": "/tɔɪˈəʊtə/",
+          "meaning": "丰田",
+          "example": "A Toyota is reliable. 丰田很可靠。"
+        },
+        {
+          "word": "phone",
+          "ipa": "/fəʊn/",
+          "meaning": "手机；电话",
+          "example": "My phone is new. 我的手机是新的。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "What make is it?",
+          "zh": "它是什么牌子？"
+        },
+        {
+          "en": "It is a Volvo.",
+          "zh": "它是一辆沃尔沃。"
+        },
+        {
+          "en": "It is a Swedish car.",
+          "zh": "它是一辆瑞典车。"
+        },
+        {
+          "en": "Is it an English car?",
+          "zh": "它是英国车吗？"
+        },
+        {
+          "en": "No, it is not.",
+          "zh": "不，它不是。"
+        },
+        {
+          "en": "What make is your phone?",
+          "zh": "你的手机是什么牌子？"
+        },
+        {
+          "en": "It is an American phone.",
+          "zh": "它是美国牌子的手机。"
+        },
+        {
+          "en": "Is she Italian?",
+          "zh": "她是意大利人吗？"
+        },
+        {
+          "en": "He is American.",
+          "zh": "他是美国人。"
+        },
+        {
+          "en": "This car is Japanese.",
+          "zh": "这辆车是日本的。"
+        }
+      ]
+    },
+    {
+      "id": 7,
+      "title": "主题：Are you a teacher? 问职业",
+      "words": [
+        {
+          "word": "job",
+          "ipa": "/dʒɒb/",
+          "meaning": "工作",
+          "example": "My job is busy. 我的工作很忙。"
+        },
+        {
+          "word": "engineer",
+          "ipa": "/ˌendʒɪˈnɪə/",
+          "meaning": "工程师",
+          "example": "He is an engineer. 他是一名工程师。"
+        },
+        {
+          "word": "doctor",
+          "ipa": "/ˈdɒktə/",
+          "meaning": "医生",
+          "example": "The doctor is kind. 医生很亲切。"
+        },
+        {
+          "word": "nurse",
+          "ipa": "/nɜːs/",
+          "meaning": "护士",
+          "example": "She is a nurse. 她是一名护士。"
+        },
+        {
+          "word": "policeman",
+          "ipa": "/pəˈliːsmən/",
+          "meaning": "警察（男）",
+          "example": "A policeman helps us. 警察帮助我们。"
+        },
+        {
+          "word": "policewoman",
+          "ipa": "/pəˈliːsˌwʊmən/",
+          "meaning": "警察（女）",
+          "example": "She is a policewoman. 她是一名女警察。"
+        },
+        {
+          "word": "taxi driver",
+          "ipa": "/ˈtæksi ˈdraɪvə/",
+          "meaning": "出租车司机",
+          "example": "A taxi driver drives a car. 出租车司机开车。"
+        },
+        {
+          "word": "air hostess",
+          "ipa": "/ˈeə ˌhəʊstəs/",
+          "meaning": "空姐",
+          "example": "An air hostess smiles. 空姐微笑着。"
+        },
+        {
+          "word": "electrician",
+          "ipa": "/ɪˌlekˈtrɪʃn/",
+          "meaning": "电工",
+          "example": "I want to be an electrician. 我想成为一名电工。"
+        },
+        {
+          "word": "worker",
+          "ipa": "/ˈwɜːkə/",
+          "meaning": "工人",
+          "example": "He is a worker. 他是一名工人。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Are you a teacher?",
+          "zh": "你是老师吗？"
+        },
+        {
+          "en": "No, I am not.",
+          "zh": "不，我不是。"
+        },
+        {
+          "en": "What is your job?",
+          "zh": "你的工作是什么？"
+        },
+        {
+          "en": "I am an electrician.",
+          "zh": "我是一名电工。"
+        },
+        {
+          "en": "Is he a doctor?",
+          "zh": "他是医生吗？"
+        },
+        {
+          "en": "Yes, he is.",
+          "zh": "是的，他是。"
+        },
+        {
+          "en": "She is a nurse.",
+          "zh": "她是一名护士。"
+        },
+        {
+          "en": "What is her job?",
+          "zh": "她的工作是什么？"
+        },
+        {
+          "en": "He is a taxi driver.",
+          "zh": "他是一名出租车司机。"
+        },
+        {
+          "en": "Are they workers?",
+          "zh": "他们是工人吗？"
+        }
+      ]
+    },
+    {
+      "id": 8,
+      "title": "主题：What's your job? 职业问答练习",
+      "words": [
+        {
+          "word": "keyboard operator",
+          "ipa": "/ˈkiːbɔːd ˈɒpəreɪtə/",
+          "meaning": "键盘操作员",
+          "example": "She is a keyboard operator. 她是键盘操作员。"
+        },
+        {
+          "word": "mechanic",
+          "ipa": "/məˈkænɪk/",
+          "meaning": "修理工",
+          "example": "A mechanic fixes cars. 修理工修汽车。"
+        },
+        {
+          "word": "hairdresser",
+          "ipa": "/ˈheədresə/",
+          "meaning": "理发师",
+          "example": "My hairdresser is good. 我的理发师很好。"
+        },
+        {
+          "word": "housewife",
+          "ipa": "/ˈhaʊswaɪf/",
+          "meaning": "家庭主妇",
+          "example": "She is a housewife. 她是家庭主妇。"
+        },
+        {
+          "word": "postman",
+          "ipa": "/ˈpəʊstmən/",
+          "meaning": "邮递员",
+          "example": "The postman comes daily. 邮递员每天来。"
+        },
+        {
+          "word": "milkman",
+          "ipa": "/ˈmɪlkmən/",
+          "meaning": "送奶工",
+          "example": "A milkman brings milk. 送奶工送牛奶。"
+        },
+        {
+          "word": "cook",
+          "ipa": "/kʊk/",
+          "meaning": "厨师；做饭",
+          "example": "He is a cook. 他是厨师。"
+        },
+        {
+          "word": "waiter",
+          "ipa": "/ˈweɪtə/",
+          "meaning": "服务员（男）",
+          "example": "The waiter is busy. 服务员很忙。"
+        },
+        {
+          "word": "waitress",
+          "ipa": "/ˈweɪtrəs/",
+          "meaning": "服务员（女）",
+          "example": "She is a waitress. 她是女服务员。"
+        },
+        {
+          "word": "office",
+          "ipa": "/ˈɒfɪs/",
+          "meaning": "办公室",
+          "example": "My office is small. 我的办公室很小。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "What's your job?",
+          "zh": "你的工作是什么？"
+        },
+        {
+          "en": "I'm a mechanic.",
+          "zh": "我是修理工。"
+        },
+        {
+          "en": "What's his job?",
+          "zh": "他的工作是什么？"
+        },
+        {
+          "en": "He's a postman.",
+          "zh": "他是邮递员。"
+        },
+        {
+          "en": "What's her job?",
+          "zh": "她的工作是什么？"
+        },
+        {
+          "en": "She's a hairdresser.",
+          "zh": "她是理发师。"
+        },
+        {
+          "en": "Is he a cook?",
+          "zh": "他是厨师吗？"
+        },
+        {
+          "en": "No, he's a waiter.",
+          "zh": "不，他是服务员。"
+        },
+        {
+          "en": "Are you an office worker?",
+          "zh": "你是办公室职员吗？"
+        },
+        {
+          "en": "Yes, I work in an office.",
+          "zh": "是的，我在办公室工作。"
+        }
+      ]
+    },
+    {
+      "id": 9,
+      "title": "主题：How are you today? 问候身体",
+      "words": [
+        {
+          "word": "hello",
+          "ipa": "/həˈləʊ/",
+          "meaning": "你好",
+          "example": "Hello, Zane! 你好，Zane！"
+        },
+        {
+          "word": "today",
+          "ipa": "/təˈdeɪ/",
+          "meaning": "今天",
+          "example": "Today is sunny. 今天阳光明媚。"
+        },
+        {
+          "word": "well",
+          "ipa": "/wel/",
+          "meaning": "健康的；好",
+          "example": "I am well. 我很好。"
+        },
+        {
+          "word": "fine",
+          "ipa": "/faɪn/",
+          "meaning": "好的",
+          "example": "I am fine. 我很好。"
+        },
+        {
+          "word": "thanks",
+          "ipa": "/θæŋks/",
+          "meaning": "谢谢",
+          "example": "Fine, thanks. 很好，谢谢。"
+        },
+        {
+          "word": "goodbye",
+          "ipa": "/ˌɡʊdˈbaɪ/",
+          "meaning": "再见",
+          "example": "Goodbye, friend. 再见，朋友。"
+        },
+        {
+          "word": "tired",
+          "ipa": "/ˈtaɪəd/",
+          "meaning": "累的",
+          "example": "I am tired today. 我今天很累。"
+        },
+        {
+          "word": "hot",
+          "ipa": "/hɒt/",
+          "meaning": "热的",
+          "example": "It is hot today. 今天很热。"
+        },
+        {
+          "word": "cold",
+          "ipa": "/kəʊld/",
+          "meaning": "冷的",
+          "example": "Beijing is cold. 北京很冷。"
+        },
+        {
+          "word": "busy",
+          "ipa": "/ˈbɪzi/",
+          "meaning": "忙的",
+          "example": "I am busy today. 我今天很忙。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Hello! How are you today?",
+          "zh": "你好！你今天怎么样？"
+        },
+        {
+          "en": "I am very well, thank you.",
+          "zh": "我很好，谢谢。"
+        },
+        {
+          "en": "And you?",
+          "zh": "你呢？"
+        },
+        {
+          "en": "I am fine, thanks.",
+          "zh": "我很好，谢谢。"
+        },
+        {
+          "en": "How is your mother?",
+          "zh": "你妈妈怎么样？"
+        },
+        {
+          "en": "She is very well.",
+          "zh": "她很好。"
+        },
+        {
+          "en": "Are you tired today?",
+          "zh": "你今天累吗？"
+        },
+        {
+          "en": "Yes, I am a little tired.",
+          "zh": "是的，我有点累。"
+        },
+        {
+          "en": "It is cold today.",
+          "zh": "今天很冷。"
+        },
+        {
+          "en": "Goodbye! See you tomorrow.",
+          "zh": "再见！明天见。"
+        }
+      ]
+    },
+    {
+      "id": 10,
+      "title": "主题：Look at... 看东西 + 形容词",
+      "words": [
+        {
+          "word": "look",
+          "ipa": "/lʊk/",
+          "meaning": "看",
+          "example": "Look at the cat. 看那只猫。"
+        },
+        {
+          "word": "fat",
+          "ipa": "/fæt/",
+          "meaning": "胖的",
+          "example": "The cat is fat. 这只猫很胖。"
+        },
+        {
+          "word": "thin",
+          "ipa": "/θɪn/",
+          "meaning": "瘦的",
+          "example": "He is thin. 他很瘦。"
+        },
+        {
+          "word": "tall",
+          "ipa": "/tɔːl/",
+          "meaning": "高的",
+          "example": "He is tall. 他很高。"
+        },
+        {
+          "word": "short",
+          "ipa": "/ʃɔːt/",
+          "meaning": "矮的；短的",
+          "example": "She is short. 她个子矮。"
+        },
+        {
+          "word": "dirty",
+          "ipa": "/ˈdɜːti/",
+          "meaning": "脏的",
+          "example": "My shoes are dirty. 我的鞋脏了。"
+        },
+        {
+          "word": "clean",
+          "ipa": "/kliːn/",
+          "meaning": "干净的",
+          "example": "The room is clean. 房间很干净。"
+        },
+        {
+          "word": "hot",
+          "ipa": "/hɒt/",
+          "meaning": "热的",
+          "example": "The water is hot. 水很热。"
+        },
+        {
+          "word": "cold",
+          "ipa": "/kəʊld/",
+          "meaning": "冷的",
+          "example": "The tea is cold. 茶凉了。"
+        },
+        {
+          "word": "old",
+          "ipa": "/əʊld/",
+          "meaning": "旧的；老的",
+          "example": "An old house. 一栋旧房子。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Look at that man.",
+          "zh": "看那个男人。"
+        },
+        {
+          "en": "He is tall.",
+          "zh": "他很高。"
+        },
+        {
+          "en": "Look at that woman.",
+          "zh": "看那个女人。"
+        },
+        {
+          "en": "She is thin.",
+          "zh": "她很瘦。"
+        },
+        {
+          "en": "Is the cat fat?",
+          "zh": "这只猫胖吗？"
+        },
+        {
+          "en": "Yes, she is a little fat.",
+          "zh": "是的，她有点胖。"
+        },
+        {
+          "en": "My coat is dirty.",
+          "zh": "我的外套脏了。"
+        },
+        {
+          "en": "The room is clean now.",
+          "zh": "房间现在干净了。"
+        },
+        {
+          "en": "Is it hot today?",
+          "zh": "今天热吗？"
+        },
+        {
+          "en": "No, it is cold.",
+          "zh": "不，今天冷。"
+        }
+      ]
+    },
+    {
+      "id": 11,
+      "title": "主题：Is this your shirt? 衣服 + whose",
+      "words": [
+        {
+          "word": "shirt",
+          "ipa": "/ʃɜːt/",
+          "meaning": "衬衫",
+          "example": "My shirt is white. 我的衬衫是白色的。"
+        },
+        {
+          "word": "blouse",
+          "ipa": "/blaʊz/",
+          "meaning": "女衬衫",
+          "example": "Her blouse is new. 她的女衬衫是新的。"
+        },
+        {
+          "word": "tie",
+          "ipa": "/taɪ/",
+          "meaning": "领带",
+          "example": "His tie is blue. 他的领带是蓝色的。"
+        },
+        {
+          "word": "whose",
+          "ipa": "/huːz/",
+          "meaning": "谁的",
+          "example": "Whose bag is this? 这是谁的包？"
+        },
+        {
+          "word": "brother",
+          "ipa": "/ˈbrʌðə/",
+          "meaning": "兄弟",
+          "example": "My brother is tall. 我兄弟很高。"
+        },
+        {
+          "word": "father",
+          "ipa": "/ˈfɑːðə/",
+          "meaning": "父亲",
+          "example": "His father is a doctor. 他父亲是医生。"
+        },
+        {
+          "word": "mother",
+          "ipa": "/ˈmʌðə/",
+          "meaning": "母亲",
+          "example": "Her mother is kind. 她母亲很亲切。"
+        },
+        {
+          "word": "sister",
+          "ipa": "/ˈsɪstə/",
+          "meaning": "姐妹",
+          "example": "My sister is a nurse. 我姐妹是护士。"
+        },
+        {
+          "word": "family",
+          "ipa": "/ˈfæməli/",
+          "meaning": "家庭",
+          "example": "My family is small. 我的家庭很小。"
+        },
+        {
+          "word": "friend",
+          "ipa": "/frend/",
+          "meaning": "朋友",
+          "example": "She is my friend. 她是我的朋友。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Whose shirt is this?",
+          "zh": "这是谁的衬衫？"
+        },
+        {
+          "en": "It is my shirt.",
+          "zh": "这是我的衬衫。"
+        },
+        {
+          "en": "Is this your tie?",
+          "zh": "这是你的领带吗？"
+        },
+        {
+          "en": "No, it is my brother's tie.",
+          "zh": "不，这是我兄弟的领带。"
+        },
+        {
+          "en": "Whose is this bag?",
+          "zh": "这个包是谁的？"
+        },
+        {
+          "en": "It is my mother's bag.",
+          "zh": "这是我妈妈的包。"
+        },
+        {
+          "en": "Is that her blouse?",
+          "zh": "那是她的女衬衫吗？"
+        },
+        {
+          "en": "Yes, it is hers.",
+          "zh": "是的，这是她的。"
+        },
+        {
+          "en": "This coat is his.",
+          "zh": "这件外套是他的。"
+        },
+        {
+          "en": "Whose phone is that?",
+          "zh": "那是谁的手机？"
+        }
+      ]
+    },
+    {
+      "id": 12,
+      "title": "主题：Whose is this...? 物主代词练习",
+      "words": [
+        {
+          "word": "mine",
+          "ipa": "/maɪn/",
+          "meaning": "我的（单独用）",
+          "example": "This book is mine. 这本书是我的。"
+        },
+        {
+          "word": "yours",
+          "ipa": "/jɔːz/",
+          "meaning": "你的（单独用）",
+          "example": "Is it yours? 这是你的吗？"
+        },
+        {
+          "word": "hers",
+          "ipa": "/hɜːz/",
+          "meaning": "她的（单独用）",
+          "example": "The bag is hers. 这个包是她的。"
+        },
+        {
+          "word": "ours",
+          "ipa": "/aʊəz/",
+          "meaning": "我们的",
+          "example": "The house is ours. 这房子是我们的。"
+        },
+        {
+          "word": "theirs",
+          "ipa": "/ðeəz/",
+          "meaning": "他们的",
+          "example": "The car is theirs. 这车是他们的。"
+        },
+        {
+          "word": "suitcase",
+          "ipa": "/ˈsuːtkeɪs/",
+          "meaning": "手提箱",
+          "example": "My suitcase is heavy. 我的手提箱很重。"
+        },
+        {
+          "word": "heavy",
+          "ipa": "/ˈhevi/",
+          "meaning": "重的",
+          "example": "The bag is heavy. 包很重。"
+        },
+        {
+          "word": "light",
+          "ipa": "/laɪt/",
+          "meaning": "轻的；灯",
+          "example": "The box is light. 盒子很轻。"
+        },
+        {
+          "word": "big",
+          "ipa": "/bɪɡ/",
+          "meaning": "大的",
+          "example": "A big house. 一栋大房子。"
+        },
+        {
+          "word": "small",
+          "ipa": "/smɔːl/",
+          "meaning": "小的",
+          "example": "A small cat. 一只小猫。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Whose is this suitcase?",
+          "zh": "这个手提箱是谁的？"
+        },
+        {
+          "en": "It is mine.",
+          "zh": "这是我的。"
+        },
+        {
+          "en": "Is this yours?",
+          "zh": "这是你的吗？"
+        },
+        {
+          "en": "No, it is hers.",
+          "zh": "不，这是她的。"
+        },
+        {
+          "en": "This book is yours, not mine.",
+          "zh": "这本书是你的，不是我的。"
+        },
+        {
+          "en": "Is the car his?",
+          "zh": "这车是他的吗？"
+        },
+        {
+          "en": "Yes, it is his.",
+          "zh": "是的，这是他的。"
+        },
+        {
+          "en": "The house is ours.",
+          "zh": "这房子是我们的。"
+        },
+        {
+          "en": "Their car is big.",
+          "zh": "他们的车很大。"
+        },
+        {
+          "en": "My suitcase is heavy.",
+          "zh": "我的手提箱很重。"
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "title": "主题：A new dress 颜色",
+      "words": [
+        {
+          "word": "colour",
+          "ipa": "/ˈkʌlə/",
+          "meaning": "颜色",
+          "example": "What colour is it? 它是什么颜色？"
+        },
+        {
+          "word": "green",
+          "ipa": "/ɡriːn/",
+          "meaning": "绿色的",
+          "example": "A green dress. 一条绿裙子。"
+        },
+        {
+          "word": "red",
+          "ipa": "/red/",
+          "meaning": "红色的",
+          "example": "A red bag. 一个红包。"
+        },
+        {
+          "word": "blue",
+          "ipa": "/bluː/",
+          "meaning": "蓝色的",
+          "example": "The sky is blue. 天空是蓝色的。"
+        },
+        {
+          "word": "yellow",
+          "ipa": "/ˈjeləʊ/",
+          "meaning": "黄色的",
+          "example": "A yellow flower. 一朵黄花。"
+        },
+        {
+          "word": "black",
+          "ipa": "/blæk/",
+          "meaning": "黑色的",
+          "example": "A black cat. 一只黑猫。"
+        },
+        {
+          "word": "white",
+          "ipa": "/waɪt/",
+          "meaning": "白色的",
+          "example": "A white shirt. 一件白衬衫。"
+        },
+        {
+          "word": "brown",
+          "ipa": "/braʊn/",
+          "meaning": "棕色的",
+          "example": "Brown shoes. 棕色鞋子。"
+        },
+        {
+          "word": "grey",
+          "ipa": "/ɡreɪ/",
+          "meaning": "灰色的",
+          "example": "A grey coat. 一件灰外套。"
+        },
+        {
+          "word": "pink",
+          "ipa": "/pɪŋk/",
+          "meaning": "粉色的",
+          "example": "A pink dress. 一条粉裙子。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "What colour is your dress?",
+          "zh": "你的裙子是什么颜色？"
+        },
+        {
+          "en": "It is green.",
+          "zh": "它是绿色的。"
+        },
+        {
+          "en": "Is your bag red?",
+          "zh": "你的包是红色的吗？"
+        },
+        {
+          "en": "No, it is blue.",
+          "zh": "不，它是蓝色的。"
+        },
+        {
+          "en": "Her coat is black.",
+          "zh": "她的外套是黑色的。"
+        },
+        {
+          "en": "My shoes are brown.",
+          "zh": "我的鞋是棕色的。"
+        },
+        {
+          "en": "What colour is the cat?",
+          "zh": "这只猫是什么颜色？"
+        },
+        {
+          "en": "She is orange and white.",
+          "zh": "她是橘白色的。"
+        },
+        {
+          "en": "This is a new pink dress.",
+          "zh": "这是一条新的粉裙子。"
+        },
+        {
+          "en": "Come upstairs and see it.",
+          "zh": "上楼来看看它。"
+        }
+      ]
+    },
+    {
+      "id": 14,
+      "title": "主题：What colour's your...? 颜色问答练习",
+      "words": [
+        {
+          "word": "hat",
+          "ipa": "/hæt/",
+          "meaning": "帽子",
+          "example": "A black hat. 一顶黑帽子。"
+        },
+        {
+          "word": "shoes",
+          "ipa": "/ʃuːz/",
+          "meaning": "鞋子（复数）",
+          "example": "My shoes are new. 我的鞋是新的。"
+        },
+        {
+          "word": "socks",
+          "ipa": "/sɒks/",
+          "meaning": "袜子（复数）",
+          "example": "White socks. 白袜子。"
+        },
+        {
+          "word": "trousers",
+          "ipa": "/ˈtraʊzəz/",
+          "meaning": "裤子",
+          "example": "His trousers are grey. 他的裤子是灰色的。"
+        },
+        {
+          "word": "jacket",
+          "ipa": "/ˈdʒækɪt/",
+          "meaning": "夹克",
+          "example": "A blue jacket. 一件蓝夹克。"
+        },
+        {
+          "word": "sweater",
+          "ipa": "/ˈswetə/",
+          "meaning": "毛衣",
+          "example": "A warm sweater. 一件暖和的毛衣。"
+        },
+        {
+          "word": "scarf",
+          "ipa": "/skɑːf/",
+          "meaning": "围巾",
+          "example": "Her scarf is red. 她的围巾是红色的。"
+        },
+        {
+          "word": "gloves",
+          "ipa": "/ɡlʌvz/",
+          "meaning": "手套（复数）",
+          "example": "Black gloves. 黑手套。"
+        },
+        {
+          "word": "same",
+          "ipa": "/seɪm/",
+          "meaning": "相同的",
+          "example": "The same colour. 相同的颜色。"
+        },
+        {
+          "word": "different",
+          "ipa": "/ˈdɪfrənt/",
+          "meaning": "不同的",
+          "example": "A different colour. 不同的颜色。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "What colour's your hat?",
+          "zh": "你的帽子是什么颜色？"
+        },
+        {
+          "en": "It's black.",
+          "zh": "它是黑色的。"
+        },
+        {
+          "en": "What colour are your shoes?",
+          "zh": "你的鞋是什么颜色？"
+        },
+        {
+          "en": "They are brown.",
+          "zh": "它们是棕色的。"
+        },
+        {
+          "en": "Is your jacket blue?",
+          "zh": "你的夹克是蓝色的吗？"
+        },
+        {
+          "en": "No, it's grey.",
+          "zh": "不，它是灰色的。"
+        },
+        {
+          "en": "Her scarf is the same colour.",
+          "zh": "她的围巾是同样的颜色。"
+        },
+        {
+          "en": "My sweater is different.",
+          "zh": "我的毛衣不一样。"
+        },
+        {
+          "en": "Are your socks white?",
+          "zh": "你的袜子是白色的吗？"
+        },
+        {
+          "en": "Yes, they are.",
+          "zh": "是的，它们是。"
+        }
+      ]
+    },
+    {
+      "id": 15,
+      "title": "主题：Your passports, please. 海关/检查",
+      "words": [
+        {
+          "word": "passport",
+          "ipa": "/ˈpɑːspɔːt/",
+          "meaning": "护照",
+          "example": "My passport is here. 我的护照在这里。"
+        },
+        {
+          "word": "customs",
+          "ipa": "/ˈkʌstəmz/",
+          "meaning": "海关",
+          "example": "Customs is over there. 海关在那边。"
+        },
+        {
+          "word": "officer",
+          "ipa": "/ˈɒfɪsə/",
+          "meaning": "官员；警官",
+          "example": "The officer is polite. 这位官员很有礼貌。"
+        },
+        {
+          "word": "tourist",
+          "ipa": "/ˈtʊərɪst/",
+          "meaning": "游客",
+          "example": "I am a tourist. 我是游客。"
+        },
+        {
+          "word": "friend",
+          "ipa": "/frend/",
+          "meaning": "朋友",
+          "example": "My friend is here. 我的朋友在这里。"
+        },
+        {
+          "word": "young",
+          "ipa": "/jʌŋ/",
+          "meaning": "年轻的",
+          "example": "She is young. 她很年轻。"
+        },
+        {
+          "word": "old",
+          "ipa": "/əʊld/",
+          "meaning": "年老的",
+          "example": "He is old. 他年纪大了。"
+        },
+        {
+          "word": "busy",
+          "ipa": "/ˈbɪzi/",
+          "meaning": "忙的",
+          "example": "The officer is busy. 官员很忙。"
+        },
+        {
+          "word": "lazy",
+          "ipa": "/ˈleɪzi/",
+          "meaning": "懒的",
+          "example": "The cat is lazy. 这只猫很懒。"
+        },
+        {
+          "word": "polite",
+          "ipa": "/pəˈlaɪt/",
+          "meaning": "有礼貌的",
+          "example": "Be polite, please. 请有礼貌。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Your passports, please.",
+          "zh": "请出示你们的护照。"
+        },
+        {
+          "en": "Here they are.",
+          "zh": "在这里，给您。"
+        },
+        {
+          "en": "Are you a tourist?",
+          "zh": "你是游客吗？"
+        },
+        {
+          "en": "Yes, I am a tourist.",
+          "zh": "是的，我是游客。"
+        },
+        {
+          "en": "Are you Chinese?",
+          "zh": "你是中国人吗？"
+        },
+        {
+          "en": "Yes, we are Chinese.",
+          "zh": "是的，我们是中国人。"
+        },
+        {
+          "en": "Is this your passport?",
+          "zh": "这是你的护照吗？"
+        },
+        {
+          "en": "Yes, it is mine.",
+          "zh": "是的，这是我的。"
+        },
+        {
+          "en": "Thank you very much.",
+          "zh": "非常感谢。"
+        },
+        {
+          "en": "Have a nice trip!",
+          "zh": "祝旅途愉快！"
+        }
+      ]
+    },
+    {
+      "id": 16,
+      "title": "主题：Are you...? 身份/状态问答练习",
+      "words": [
+        {
+          "word": "tired",
+          "ipa": "/ˈtaɪəd/",
+          "meaning": "累的",
+          "example": "Are you tired? 你累吗？"
+        },
+        {
+          "word": "thirsty",
+          "ipa": "/ˈθɜːsti/",
+          "meaning": "渴的",
+          "example": "I am thirsty. 我渴了。"
+        },
+        {
+          "word": "hungry",
+          "ipa": "/ˈhʌŋɡri/",
+          "meaning": "饿的",
+          "example": "The cat is hungry. 猫饿了。"
+        },
+        {
+          "word": "happy",
+          "ipa": "/ˈhæpi/",
+          "meaning": "开心的",
+          "example": "She is happy. 她很开心。"
+        },
+        {
+          "word": "sad",
+          "ipa": "/sæd/",
+          "meaning": "难过的",
+          "example": "He is sad today. 他今天很难过。"
+        },
+        {
+          "word": "angry",
+          "ipa": "/ˈæŋɡri/",
+          "meaning": "生气的",
+          "example": "Do not be angry. 别生气。"
+        },
+        {
+          "word": "ready",
+          "ipa": "/ˈredi/",
+          "meaning": "准备好的",
+          "example": "I am ready. 我准备好了。"
+        },
+        {
+          "word": "late",
+          "ipa": "/leɪt/",
+          "meaning": "迟到的",
+          "example": "Sorry, I am late. 对不起，我迟到了。"
+        },
+        {
+          "word": "early",
+          "ipa": "/ˈɜːli/",
+          "meaning": "早的",
+          "example": "It is early. 现在还早。"
+        },
+        {
+          "word": "free",
+          "ipa": "/friː/",
+          "meaning": "有空的；免费的",
+          "example": "Are you free today? 你今天有空吗？"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Are you tired?",
+          "zh": "你累吗？"
+        },
+        {
+          "en": "Yes, I am.",
+          "zh": "是的，我累。"
+        },
+        {
+          "en": "Is she thirsty?",
+          "zh": "她渴吗？"
+        },
+        {
+          "en": "No, she isn't.",
+          "zh": "不，她不渴。"
+        },
+        {
+          "en": "Are they hungry?",
+          "zh": "他们饿吗？"
+        },
+        {
+          "en": "Yes, they are.",
+          "zh": "是的，他们饿。"
+        },
+        {
+          "en": "Is he happy today?",
+          "zh": "他今天开心吗？"
+        },
+        {
+          "en": "He is very happy.",
+          "zh": "他非常开心。"
+        },
+        {
+          "en": "Are you ready?",
+          "zh": "你准备好了吗？"
+        },
+        {
+          "en": "Yes, let's go.",
+          "zh": "是的，我们走吧。"
+        }
+      ]
+    },
+    {
+      "id": 17,
+      "title": "主题：How do you do? 正式介绍 + 职业",
+      "words": [
+        {
+          "word": "employee",
+          "ipa": "/ɪmˈplɔɪiː/",
+          "meaning": "雇员",
+          "example": "He is an employee. 他是一名雇员。"
+        },
+        {
+          "word": "employer",
+          "ipa": "/ɪmˈplɔɪə/",
+          "meaning": "雇主",
+          "example": "My employer is fair. 我的雇主很公平。"
+        },
+        {
+          "word": "hard-working",
+          "ipa": "/ˌhɑːdˈwɜːkɪŋ/",
+          "meaning": "勤奋的",
+          "example": "She is hard-working. 她很勤奋。"
+        },
+        {
+          "word": "sales rep",
+          "ipa": "/ˈseɪlz rep/",
+          "meaning": "销售代表",
+          "example": "A sales rep sells things. 销售代表卖东西。"
+        },
+        {
+          "word": "assistant",
+          "ipa": "/əˈsɪstənt/",
+          "meaning": "助手",
+          "example": "She is an assistant. 她是一名助手。"
+        },
+        {
+          "word": "manager",
+          "ipa": "/ˈmænɪdʒə/",
+          "meaning": "经理",
+          "example": "The manager is busy. 经理很忙。"
+        },
+        {
+          "word": "company",
+          "ipa": "/ˈkʌmpəni/",
+          "meaning": "公司",
+          "example": "My company is big. 我的公司很大。"
+        },
+        {
+          "word": "work",
+          "ipa": "/wɜːk/",
+          "meaning": "工作",
+          "example": "I work every day. 我每天工作。"
+        },
+        {
+          "word": "sell",
+          "ipa": "/sel/",
+          "meaning": "卖",
+          "example": "He sells cars. 他卖汽车。"
+        },
+        {
+          "word": "help",
+          "ipa": "/help/",
+          "meaning": "帮助",
+          "example": "I help my friend. 我帮助朋友。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "How do you do?",
+          "zh": "您好（正式介绍）。"
+        },
+        {
+          "en": "This is Mr. Smith.",
+          "zh": "这位是 Smith 先生。"
+        },
+        {
+          "en": "He is an employee.",
+          "zh": "他是一名雇员。"
+        },
+        {
+          "en": "She is hard-working.",
+          "zh": "她很勤奋。"
+        },
+        {
+          "en": "What does he do?",
+          "zh": "他是做什么的？"
+        },
+        {
+          "en": "He is a sales rep.",
+          "zh": "他是销售代表。"
+        },
+        {
+          "en": "She works for a big company.",
+          "zh": "她在一家大公司工作。"
+        },
+        {
+          "en": "He sells computers.",
+          "zh": "他卖电脑。"
+        },
+        {
+          "en": "I work hard every day.",
+          "zh": "我每天努力工作。"
+        },
+        {
+          "en": "Nice to meet you, Mr. Smith.",
+          "zh": "很高兴认识您，Smith 先生。"
+        }
+      ]
+    },
+    {
+      "id": 18,
+      "title": "主题：What are their jobs? 他们的工作",
+      "words": [
+        {
+          "word": "they",
+          "ipa": "/ðeɪ/",
+          "meaning": "他们",
+          "example": "They are workers. 他们是工人。"
+        },
+        {
+          "word": "their",
+          "ipa": "/ðeə/",
+          "meaning": "他们的",
+          "example": "Their jobs are hard. 他们的工作很辛苦。"
+        },
+        {
+          "word": "we",
+          "ipa": "/wiː/",
+          "meaning": "我们",
+          "example": "We are students. 我们是学生。"
+        },
+        {
+          "word": "our",
+          "ipa": "/aʊə/",
+          "meaning": "我们的",
+          "example": "Our cat is cute. 我们的猫很可爱。"
+        },
+        {
+          "word": "you (复数)",
+          "ipa": "/juː/",
+          "meaning": "你们",
+          "example": "You are friends. 你们是朋友。"
+        },
+        {
+          "word": "farmers",
+          "ipa": "/ˈfɑːməz/",
+          "meaning": "农民（复数）",
+          "example": "They are farmers. 他们是农民。"
+        },
+        {
+          "word": "drivers",
+          "ipa": "/ˈdraɪvəz/",
+          "meaning": "司机（复数）",
+          "example": "Drivers drive cars. 司机开车。"
+        },
+        {
+          "word": "teachers",
+          "ipa": "/ˈtiːtʃəz/",
+          "meaning": "老师（复数）",
+          "example": "Teachers help students. 老师帮助学生。"
+        },
+        {
+          "word": "nurses",
+          "ipa": "/ˈnɜːsɪz/",
+          "meaning": "护士（复数）",
+          "example": "Nurses help doctors. 护士帮助医生。"
+        },
+        {
+          "word": "cooks",
+          "ipa": "/kʊks/",
+          "meaning": "厨师（复数）",
+          "example": "Cooks cook food. 厨师做食物。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "What are their jobs?",
+          "zh": "他们的工作是什么？"
+        },
+        {
+          "en": "They are farmers.",
+          "zh": "他们是农民。"
+        },
+        {
+          "en": "Are they drivers?",
+          "zh": "他们是司机吗？"
+        },
+        {
+          "en": "No, they are teachers.",
+          "zh": "不，他们是老师。"
+        },
+        {
+          "en": "What are your jobs?",
+          "zh": "你们的工作是什么？"
+        },
+        {
+          "en": "We are office workers.",
+          "zh": "我们是办公室职员。"
+        },
+        {
+          "en": "Their company is big.",
+          "zh": "他们的公司很大。"
+        },
+        {
+          "en": "Our jobs are busy.",
+          "zh": "我们的工作很忙。"
+        },
+        {
+          "en": "Are you students?",
+          "zh": "你们是学生吗？"
+        },
+        {
+          "en": "Yes, we are.",
+          "zh": "是的，我们是。"
+        }
+      ]
+    },
+    {
+      "id": 19,
+      "title": "主题：Tired and thirsty 累和渴 + 想要",
+      "words": [
+        {
+          "word": "matter",
+          "ipa": "/ˈmætə/",
+          "meaning": "事情；问题",
+          "example": "What's the matter? 怎么了？"
+        },
+        {
+          "word": "children",
+          "ipa": "/ˈtʃɪldrən/",
+          "meaning": "孩子们",
+          "example": "The children are happy. 孩子们很开心。"
+        },
+        {
+          "word": "thirsty",
+          "ipa": "/ˈθɜːsti/",
+          "meaning": "渴的",
+          "example": "I am thirsty. 我渴了。"
+        },
+        {
+          "word": "tired",
+          "ipa": "/ˈtaɪəd/",
+          "meaning": "累的",
+          "example": "We are tired. 我们累了。"
+        },
+        {
+          "word": "sit down",
+          "ipa": "/sɪt daʊn/",
+          "meaning": "坐下",
+          "example": "Sit down, please. 请坐下。"
+        },
+        {
+          "word": "drink",
+          "ipa": "/drɪŋk/",
+          "meaning": "喝；饮料",
+          "example": "I drink water. 我喝水。"
+        },
+        {
+          "word": "water",
+          "ipa": "/ˈwɔːtə/",
+          "meaning": "水",
+          "example": "Water is important. 水很重要。"
+        },
+        {
+          "word": "tea",
+          "ipa": "/tiː/",
+          "meaning": "茶",
+          "example": "A cup of tea. 一杯茶。"
+        },
+        {
+          "word": "coffee",
+          "ipa": "/ˈkɒfi/",
+          "meaning": "咖啡",
+          "example": "I like coffee. 我喜欢咖啡。"
+        },
+        {
+          "word": "milk",
+          "ipa": "/mɪlk/",
+          "meaning": "牛奶",
+          "example": "Milk is white. 牛奶是白色的。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "What's the matter?",
+          "zh": "怎么了？"
+        },
+        {
+          "en": "We are tired and thirsty.",
+          "zh": "我们又累又渴。"
+        },
+        {
+          "en": "Sit down here.",
+          "zh": "坐在这里。"
+        },
+        {
+          "en": "Are you hungry too?",
+          "zh": "你也饿吗？"
+        },
+        {
+          "en": "Yes, we are hungry.",
+          "zh": "是的，我们饿了。"
+        },
+        {
+          "en": "I want some water.",
+          "zh": "我想要一些水。"
+        },
+        {
+          "en": "Do you want tea or coffee?",
+          "zh": "你想要茶还是咖啡？"
+        },
+        {
+          "en": "Tea, please.",
+          "zh": "请给我茶。"
+        },
+        {
+          "en": "The children are thirsty.",
+          "zh": "孩子们渴了。"
+        },
+        {
+          "en": "Drink some milk.",
+          "zh": "喝点牛奶吧。"
+        }
+      ]
+    },
+    {
+      "id": 20,
+      "title": "主题：Look at them! 他们/她们/它们",
+      "words": [
+        {
+          "word": "them",
+          "ipa": "/ðem/",
+          "meaning": "他们（宾格）",
+          "example": "Look at them. 看他们。"
+        },
+        {
+          "word": "us",
+          "ipa": "/ʌs/",
+          "meaning": "我们（宾格）",
+          "example": "Help us, please. 请帮我们。"
+        },
+        {
+          "word": "him",
+          "ipa": "/hɪm/",
+          "meaning": "他（宾格）",
+          "example": "Look at him. 看他。"
+        },
+        {
+          "word": "her (宾格)",
+          "ipa": "/hɜː/",
+          "meaning": "她（宾格）",
+          "example": "Help her, please. 请帮她。"
+        },
+        {
+          "word": "big",
+          "ipa": "/bɪɡ/",
+          "meaning": "大的",
+          "example": "They are big. 它们很大。"
+        },
+        {
+          "word": "small",
+          "ipa": "/smɔːl/",
+          "meaning": "小的",
+          "example": "The boxes are small. 盒子很小。"
+        },
+        {
+          "word": "open",
+          "ipa": "/ˈəʊpən/",
+          "meaning": "打开的",
+          "example": "The door is open. 门开着。"
+        },
+        {
+          "word": "shut",
+          "ipa": "/ʃʌt/",
+          "meaning": "关上的",
+          "example": "The window is shut. 窗户关着。"
+        },
+        {
+          "word": "heavy",
+          "ipa": "/ˈhevi/",
+          "meaning": "重的",
+          "example": "The bags are heavy. 包很重。"
+        },
+        {
+          "word": "light",
+          "ipa": "/laɪt/",
+          "meaning": "轻的",
+          "example": "The books are light. 书很轻。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Look at them!",
+          "zh": "看他们！"
+        },
+        {
+          "en": "They are tired.",
+          "zh": "他们累了。"
+        },
+        {
+          "en": "Look at him.",
+          "zh": "看他。"
+        },
+        {
+          "en": "He is tall.",
+          "zh": "他很高。"
+        },
+        {
+          "en": "Look at her.",
+          "zh": "看她。"
+        },
+        {
+          "en": "She is happy.",
+          "zh": "她很开心。"
+        },
+        {
+          "en": "Are the bags heavy?",
+          "zh": "这些包重吗？"
+        },
+        {
+          "en": "Yes, they are heavy.",
+          "zh": "是的，它们很重。"
+        },
+        {
+          "en": "The windows are shut.",
+          "zh": "窗户都关着。"
+        },
+        {
+          "en": "Open them, please.",
+          "zh": "请把它们打开。"
+        }
+      ]
+    },
+    {
+      "id": 21,
+      "title": "主题：Which book? 哪一个",
+      "words": [
+        {
+          "word": "which",
+          "ipa": "/wɪtʃ/",
+          "meaning": "哪一个",
+          "example": "Which book? 哪本书？"
+        },
+        {
+          "word": "one",
+          "ipa": "/wʌn/",
+          "meaning": "一个（代替名词）",
+          "example": "The red one. 红色的那个。"
+        },
+        {
+          "word": "empty",
+          "ipa": "/ˈempti/",
+          "meaning": "空的",
+          "example": "The bottle is empty. 瓶子是空的。"
+        },
+        {
+          "word": "full",
+          "ipa": "/fʊl/",
+          "meaning": "满的",
+          "example": "The cup is full. 杯子是满的。"
+        },
+        {
+          "word": "large",
+          "ipa": "/lɑːdʒ/",
+          "meaning": "大的",
+          "example": "A large box. 一个大盒子。"
+        },
+        {
+          "word": "little",
+          "ipa": "/ˈlɪtl/",
+          "meaning": "小的",
+          "example": "A little cat. 一只小猫。"
+        },
+        {
+          "word": "sharp",
+          "ipa": "/ʃɑːp/",
+          "meaning": "锋利的",
+          "example": "A sharp knife. 一把锋利的刀。"
+        },
+        {
+          "word": "blunt",
+          "ipa": "/blʌnt/",
+          "meaning": "钝的",
+          "example": "A blunt knife. 一把钝刀。"
+        },
+        {
+          "word": "bottle",
+          "ipa": "/ˈbɒtl/",
+          "meaning": "瓶子",
+          "example": "A bottle of water. 一瓶水。"
+        },
+        {
+          "word": "cup",
+          "ipa": "/kʌp/",
+          "meaning": "杯子",
+          "example": "A cup of tea. 一杯茶。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Which book do you want?",
+          "zh": "你想要哪本书？"
+        },
+        {
+          "en": "The red one, please.",
+          "zh": "请给我红色的那本。"
+        },
+        {
+          "en": "Which one is yours?",
+          "zh": "哪一个是你的？"
+        },
+        {
+          "en": "The small one is mine.",
+          "zh": "小的那个是我的。"
+        },
+        {
+          "en": "Is the bottle empty?",
+          "zh": "瓶子是空的吗？"
+        },
+        {
+          "en": "No, it is full.",
+          "zh": "不，它是满的。"
+        },
+        {
+          "en": "Which cup is clean?",
+          "zh": "哪个杯子是干净的？"
+        },
+        {
+          "en": "The blue one is clean.",
+          "zh": "蓝色的那个是干净的。"
+        },
+        {
+          "en": "Give me the large one.",
+          "zh": "把大的那个给我。"
+        },
+        {
+          "en": "Here you are.",
+          "zh": "给你。"
+        }
+      ]
+    },
+    {
+      "id": 22,
+      "title": "主题：Give me / him / her... 给某人东西",
+      "words": [
+        {
+          "word": "give",
+          "ipa": "/ɡɪv/",
+          "meaning": "给",
+          "example": "Give me the book. 把书给我。"
+        },
+        {
+          "word": "me",
+          "ipa": "/miː/",
+          "meaning": "我（宾格）",
+          "example": "Give me water. 给我水。"
+        },
+        {
+          "word": "him",
+          "ipa": "/hɪm/",
+          "meaning": "他（宾格）",
+          "example": "Give him a pen. 给他一支笔。"
+        },
+        {
+          "word": "her",
+          "ipa": "/hɜː/",
+          "meaning": "她（宾格）",
+          "example": "Give her a book. 给她一本书。"
+        },
+        {
+          "word": "us",
+          "ipa": "/ʌs/",
+          "meaning": "我们（宾格）",
+          "example": "Give us tea. 给我们茶。"
+        },
+        {
+          "word": "them",
+          "ipa": "/ðem/",
+          "meaning": "他们（宾格）",
+          "example": "Give them food. 给他们食物。"
+        },
+        {
+          "word": "knife",
+          "ipa": "/naɪf/",
+          "meaning": "刀",
+          "example": "A sharp knife. 一把锋利的刀。"
+        },
+        {
+          "word": "fork",
+          "ipa": "/fɔːk/",
+          "meaning": "叉子",
+          "example": "A fork and a knife. 一把叉子和一把刀。"
+        },
+        {
+          "word": "spoon",
+          "ipa": "/spuːn/",
+          "meaning": "勺子",
+          "example": "A spoon for soup. 喝汤的勺子。"
+        },
+        {
+          "word": "glass",
+          "ipa": "/ɡlɑːs/",
+          "meaning": "玻璃杯",
+          "example": "A glass of milk. 一杯牛奶。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Give me a book, please.",
+          "zh": "请给我一本书。"
+        },
+        {
+          "en": "Give him a pen.",
+          "zh": "给他一支笔。"
+        },
+        {
+          "en": "Give her the red one.",
+          "zh": "把红色的那个给她。"
+        },
+        {
+          "en": "Give us some water.",
+          "zh": "给我们一些水。"
+        },
+        {
+          "en": "Give them some food.",
+          "zh": "给他们一些食物。"
+        },
+        {
+          "en": "Which knife?",
+          "zh": "哪把刀？"
+        },
+        {
+          "en": "The sharp one.",
+          "zh": "锋利的那把。"
+        },
+        {
+          "en": "Give me a glass of milk.",
+          "zh": "给我一杯牛奶。"
+        },
+        {
+          "en": "Here you are.",
+          "zh": "给你。"
+        },
+        {
+          "en": "Thank you very much.",
+          "zh": "非常感谢。"
+        }
+      ]
+    },
+    {
+      "id": 23,
+      "title": "主题：Which glasses? 复数物品",
+      "words": [
+        {
+          "word": "glasses",
+          "ipa": "/ˈɡlɑːsɪz/",
+          "meaning": "眼镜；玻璃杯（复数）",
+          "example": "My glasses are new. 我的眼镜是新的。"
+        },
+        {
+          "word": "these",
+          "ipa": "/ðiːz/",
+          "meaning": "这些",
+          "example": "These books are mine. 这些书是我的。"
+        },
+        {
+          "word": "those",
+          "ipa": "/ðəʊz/",
+          "meaning": "那些",
+          "example": "Those cars are fast. 那些车很快。"
+        },
+        {
+          "word": "on",
+          "ipa": "/ɒn/",
+          "meaning": "在……上面",
+          "example": "The book is on the table. 书在桌子上。"
+        },
+        {
+          "word": "table",
+          "ipa": "/ˈteɪbl/",
+          "meaning": "桌子",
+          "example": "A big table. 一张大桌子。"
+        },
+        {
+          "word": "desk",
+          "ipa": "/desk/",
+          "meaning": "书桌",
+          "example": "My desk is clean. 我的书桌很干净。"
+        },
+        {
+          "word": "shelf",
+          "ipa": "/ʃelf/",
+          "meaning": "架子",
+          "example": "Books on the shelf. 架子上的书。"
+        },
+        {
+          "word": "box",
+          "ipa": "/bɒks/",
+          "meaning": "盒子",
+          "example": "A small box. 一个小盒子。"
+        },
+        {
+          "word": "newspaper",
+          "ipa": "/ˈnjuːzpeɪpə/",
+          "meaning": "报纸",
+          "example": "I read a newspaper. 我读报纸。"
+        },
+        {
+          "word": "magazine",
+          "ipa": "/ˌmæɡəˈziːn/",
+          "meaning": "杂志",
+          "example": "A new magazine. 一本新杂志。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Which glasses do you want?",
+          "zh": "你想要哪副眼镜？"
+        },
+        {
+          "en": "The ones on the table.",
+          "zh": "桌子上的那副。"
+        },
+        {
+          "en": "These books are mine.",
+          "zh": "这些书是我的。"
+        },
+        {
+          "en": "Those cars are theirs.",
+          "zh": "那些车是他们的。"
+        },
+        {
+          "en": "Are these yours?",
+          "zh": "这些是你的吗？"
+        },
+        {
+          "en": "No, those are mine.",
+          "zh": "不，那些是我的。"
+        },
+        {
+          "en": "The newspaper is on the desk.",
+          "zh": "报纸在书桌上。"
+        },
+        {
+          "en": "Which magazine is new?",
+          "zh": "哪本杂志是新的？"
+        },
+        {
+          "en": "The one on the shelf.",
+          "zh": "架子上的那本。"
+        },
+        {
+          "en": "Give me those, please.",
+          "zh": "请把那些给我。"
+        }
+      ]
+    },
+    {
+      "id": 24,
+      "title": "主题：Give me some... some 与不可数名词",
+      "words": [
+        {
+          "word": "some",
+          "ipa": "/sʌm/",
+          "meaning": "一些",
+          "example": "Some water, please. 请给我一些水。"
+        },
+        {
+          "word": "bread",
+          "ipa": "/bred/",
+          "meaning": "面包",
+          "example": "I eat bread. 我吃面包。"
+        },
+        {
+          "word": "cheese",
+          "ipa": "/tʃiːz/",
+          "meaning": "奶酪",
+          "example": "Cheese is yellow. 奶酪是黄色的。"
+        },
+        {
+          "word": "butter",
+          "ipa": "/ˈbʌtə/",
+          "meaning": "黄油",
+          "example": "Bread and butter. 面包和黄油。"
+        },
+        {
+          "word": "sugar",
+          "ipa": "/ˈʃʊɡə/",
+          "meaning": "糖",
+          "example": "Sugar is sweet. 糖很甜。"
+        },
+        {
+          "word": "rice",
+          "ipa": "/raɪs/",
+          "meaning": "米饭；大米",
+          "example": "I like rice. 我喜欢米饭。"
+        },
+        {
+          "word": "meat",
+          "ipa": "/miːt/",
+          "meaning": "肉",
+          "example": "Meat is expensive. 肉很贵。"
+        },
+        {
+          "word": "fish",
+          "ipa": "/fɪʃ/",
+          "meaning": "鱼",
+          "example": "Fish is healthy. 鱼很健康。"
+        },
+        {
+          "word": "fruit",
+          "ipa": "/fruːt/",
+          "meaning": "水果",
+          "example": "Fruit is good for you. 水果对你好。"
+        },
+        {
+          "word": "food",
+          "ipa": "/fuːd/",
+          "meaning": "食物",
+          "example": "Food is ready. 食物准备好了。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Give me some bread, please.",
+          "zh": "请给我一些面包。"
+        },
+        {
+          "en": "Do you want some cheese?",
+          "zh": "你想要一些奶酪吗？"
+        },
+        {
+          "en": "Yes, please.",
+          "zh": "好的，请给我。"
+        },
+        {
+          "en": "No, thank you.",
+          "zh": "不了，谢谢。"
+        },
+        {
+          "en": "I want some rice.",
+          "zh": "我想要一些米饭。"
+        },
+        {
+          "en": "Is there any sugar?",
+          "zh": "有糖吗？"
+        },
+        {
+          "en": "Give her some fruit.",
+          "zh": "给她一些水果。"
+        },
+        {
+          "en": "The fish is fresh.",
+          "zh": "这鱼很新鲜。"
+        },
+        {
+          "en": "Some meat, please.",
+          "zh": "请给我一些肉。"
+        },
+        {
+          "en": "Here is your food.",
+          "zh": "这是你的食物。"
+        }
+      ]
+    },
+    {
+      "id": 25,
+      "title": "主题：Mrs. Smith's kitchen 厨房 + there is",
+      "words": [
+        {
+          "word": "kitchen",
+          "ipa": "/ˈkɪtʃɪn/",
+          "meaning": "厨房",
+          "example": "The kitchen is clean. 厨房很干净。"
+        },
+        {
+          "word": "refrigerator",
+          "ipa": "/rɪˈfrɪdʒəreɪtə/",
+          "meaning": "冰箱",
+          "example": "The fridge is full. 冰箱满了。"
+        },
+        {
+          "word": "cooker",
+          "ipa": "/ˈkʊkə/",
+          "meaning": "炉灶",
+          "example": "The cooker is hot. 炉灶很热。"
+        },
+        {
+          "word": "sink",
+          "ipa": "/sɪŋk/",
+          "meaning": "水槽",
+          "example": "Wash in the sink. 在水槽里洗。"
+        },
+        {
+          "word": "room",
+          "ipa": "/ruːm/",
+          "meaning": "房间",
+          "example": "A small room. 一个小房间。"
+        },
+        {
+          "word": "door",
+          "ipa": "/dɔː/",
+          "meaning": "门",
+          "example": "Open the door. 打开门。"
+        },
+        {
+          "word": "window",
+          "ipa": "/ˈwɪndəʊ/",
+          "meaning": "窗户",
+          "example": "The window is open. 窗户开着。"
+        },
+        {
+          "word": "wall",
+          "ipa": "/wɔːl/",
+          "meaning": "墙",
+          "example": "A white wall. 一面白墙。"
+        },
+        {
+          "word": "floor",
+          "ipa": "/flɔː/",
+          "meaning": "地板",
+          "example": "The floor is clean. 地板很干净。"
+        },
+        {
+          "word": "cupboard",
+          "ipa": "/ˈkʌbəd/",
+          "meaning": "橱柜",
+          "example": "Cups in the cupboard. 杯子在橱柜里。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is Mrs. Smith's kitchen.",
+          "zh": "这是 Smith 太太的厨房。"
+        },
+        {
+          "en": "There is a refrigerator in it.",
+          "zh": "里面有一个冰箱。"
+        },
+        {
+          "en": "The refrigerator is white.",
+          "zh": "冰箱是白色的。"
+        },
+        {
+          "en": "There is a table in the room.",
+          "zh": "房间里有一张桌子。"
+        },
+        {
+          "en": "There are some cups on it.",
+          "zh": "上面有一些杯子。"
+        },
+        {
+          "en": "The sink is near the window.",
+          "zh": "水槽在窗户附近。"
+        },
+        {
+          "en": "Is there a cooker?",
+          "zh": "有炉灶吗？"
+        },
+        {
+          "en": "Yes, there is.",
+          "zh": "是的，有。"
+        },
+        {
+          "en": "There is no milk in the fridge.",
+          "zh": "冰箱里没有牛奶。"
+        },
+        {
+          "en": "The kitchen is small but clean.",
+          "zh": "厨房小但干净。"
+        }
+      ]
+    },
+    {
+      "id": 26,
+      "title": "主题：Where is it? 问位置",
+      "words": [
+        {
+          "word": "where",
+          "ipa": "/weə/",
+          "meaning": "在哪里",
+          "example": "Where is my phone? 我的手机在哪里？"
+        },
+        {
+          "word": "in",
+          "ipa": "/ɪn/",
+          "meaning": "在……里面",
+          "example": "In the kitchen. 在厨房里。"
+        },
+        {
+          "word": "on",
+          "ipa": "/ɒn/",
+          "meaning": "在……上面",
+          "example": "On the table. 在桌子上。"
+        },
+        {
+          "word": "near",
+          "ipa": "/nɪə/",
+          "meaning": "在……附近",
+          "example": "Near the door. 在门附近。"
+        },
+        {
+          "word": "under",
+          "ipa": "/ˈʌndə/",
+          "meaning": "在……下面",
+          "example": "Under the table. 在桌子下面。"
+        },
+        {
+          "word": "behind",
+          "ipa": "/bɪˈhaɪnd/",
+          "meaning": "在……后面",
+          "example": "Behind the door. 在门后面。"
+        },
+        {
+          "word": "front",
+          "ipa": "/frʌnt/",
+          "meaning": "前面",
+          "example": "In front of the house. 在房子前面。"
+        },
+        {
+          "word": "left",
+          "ipa": "/left/",
+          "meaning": "左边",
+          "example": "On the left. 在左边。"
+        },
+        {
+          "word": "right",
+          "ipa": "/raɪt/",
+          "meaning": "右边；对的",
+          "example": "On the right. 在右边。"
+        },
+        {
+          "word": "middle",
+          "ipa": "/ˈmɪdl/",
+          "meaning": "中间",
+          "example": "In the middle. 在中间。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Where is my book?",
+          "zh": "我的书在哪里？"
+        },
+        {
+          "en": "It is on the table.",
+          "zh": "它在桌子上。"
+        },
+        {
+          "en": "Where are my shoes?",
+          "zh": "我的鞋在哪里？"
+        },
+        {
+          "en": "They are under the bed.",
+          "zh": "它们在床下面。"
+        },
+        {
+          "en": "Where is the cat?",
+          "zh": "猫在哪里？"
+        },
+        {
+          "en": "She is in the kitchen.",
+          "zh": "她在厨房里。"
+        },
+        {
+          "en": "Is the bank near here?",
+          "zh": "银行在这附近吗？"
+        },
+        {
+          "en": "Yes, it is on the left.",
+          "zh": "是的，它在左边。"
+        },
+        {
+          "en": "Where is the station?",
+          "zh": "车站在哪里？"
+        },
+        {
+          "en": "It is in front of the hotel.",
+          "zh": "它在酒店前面。"
+        }
+      ]
+    },
+    {
+      "id": 27,
+      "title": "主题：Mrs. Smith's living room 客厅",
+      "words": [
+        {
+          "word": "living room",
+          "ipa": "/ˈlɪvɪŋ ruːm/",
+          "meaning": "客厅",
+          "example": "The living room is big. 客厅很大。"
+        },
+        {
+          "word": "sofa",
+          "ipa": "/ˈsəʊfə/",
+          "meaning": "沙发",
+          "example": "Sit on the sofa. 坐在沙发上。"
+        },
+        {
+          "word": "armchair",
+          "ipa": "/ˈɑːmtʃeə/",
+          "meaning": "扶手椅",
+          "example": "An old armchair. 一把旧扶手椅。"
+        },
+        {
+          "word": "television",
+          "ipa": "/ˈtelɪvɪʒn/",
+          "meaning": "电视",
+          "example": "Watch television. 看电视。"
+        },
+        {
+          "word": "stereo",
+          "ipa": "/ˈsteriəʊ/",
+          "meaning": "音响",
+          "example": "A new stereo. 一套新音响。"
+        },
+        {
+          "word": "bookcase",
+          "ipa": "/ˈbʊkkeɪs/",
+          "meaning": "书柜",
+          "example": "Books in the bookcase. 书在书柜里。"
+        },
+        {
+          "word": "picture",
+          "ipa": "/ˈpɪktʃə/",
+          "meaning": "图画；照片",
+          "example": "A picture on the wall. 墙上的一幅画。"
+        },
+        {
+          "word": "curtain",
+          "ipa": "/ˈkɜːtn/",
+          "meaning": "窗帘",
+          "example": "Open the curtain. 拉开窗帘。"
+        },
+        {
+          "word": "carpet",
+          "ipa": "/ˈkɑːpɪt/",
+          "meaning": "地毯",
+          "example": "A red carpet. 一块红地毯。"
+        },
+        {
+          "word": "lamp",
+          "ipa": "/læmp/",
+          "meaning": "台灯",
+          "example": "Turn on the lamp. 打开台灯。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "This is the living room.",
+          "zh": "这是客厅。"
+        },
+        {
+          "en": "There is a sofa in it.",
+          "zh": "里面有一张沙发。"
+        },
+        {
+          "en": "There are two armchairs.",
+          "zh": "有两把扶手椅。"
+        },
+        {
+          "en": "The television is near the window.",
+          "zh": "电视在窗户附近。"
+        },
+        {
+          "en": "There are some books in the bookcase.",
+          "zh": "书柜里有一些书。"
+        },
+        {
+          "en": "The picture is on the wall.",
+          "zh": "画在墙上。"
+        },
+        {
+          "en": "Is there a carpet?",
+          "zh": "有地毯吗？"
+        },
+        {
+          "en": "Yes, there is a red carpet.",
+          "zh": "是的，有一块红地毯。"
+        },
+        {
+          "en": "The lamp is on the table.",
+          "zh": "台灯在桌子上。"
+        },
+        {
+          "en": "The room is comfortable.",
+          "zh": "这个房间很舒服。"
+        }
+      ]
+    },
+    {
+      "id": 28,
+      "title": "主题：Where are they? 复数位置练习",
+      "words": [
+        {
+          "word": "plates",
+          "ipa": "/pleɪts/",
+          "meaning": "盘子（复数）",
+          "example": "Plates on the table. 桌子上的盘子。"
+        },
+        {
+          "word": "bottles",
+          "ipa": "/ˈbɒtlz/",
+          "meaning": "瓶子（复数）",
+          "example": "Bottles in the fridge. 冰箱里的瓶子。"
+        },
+        {
+          "word": "boxes",
+          "ipa": "/ˈbɒksɪz/",
+          "meaning": "盒子（复数）",
+          "example": "Boxes on the floor. 地板上的盒子。"
+        },
+        {
+          "word": "keys",
+          "ipa": "/kiːz/",
+          "meaning": "钥匙（复数）",
+          "example": "My keys are here. 我的钥匙在这里。"
+        },
+        {
+          "word": "clothes",
+          "ipa": "/kləʊðz/",
+          "meaning": "衣服（复数）",
+          "example": "Clothes on the bed. 床上的衣服。"
+        },
+        {
+          "word": "newspapers",
+          "ipa": "/ˈnjuːzpeɪpəz/",
+          "meaning": "报纸（复数）",
+          "example": "Newspapers on the desk. 书桌上的报纸。"
+        },
+        {
+          "word": "magazines",
+          "ipa": "/ˌmæɡəˈziːnz/",
+          "meaning": "杂志（复数）",
+          "example": "Magazines on the shelf. 架子上的杂志。"
+        },
+        {
+          "word": "cigarettes",
+          "ipa": "/ˌsɪɡəˈrets/",
+          "meaning": "香烟（复数）",
+          "example": "Cigarettes are bad. 香烟有害。"
+        },
+        {
+          "word": "beds",
+          "ipa": "/bedz/",
+          "meaning": "床（复数）",
+          "example": "Two beds in the room. 房间里两张床。"
+        },
+        {
+          "word": "chairs",
+          "ipa": "/tʃeəz/",
+          "meaning": "椅子（复数）",
+          "example": "Chairs near the table. 桌子旁的椅子。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Where are the plates?",
+          "zh": "盘子在哪里？"
+        },
+        {
+          "en": "They are on the table.",
+          "zh": "它们在桌子上。"
+        },
+        {
+          "en": "Where are my keys?",
+          "zh": "我的钥匙在哪里？"
+        },
+        {
+          "en": "They are in your bag.",
+          "zh": "它们在你的包里。"
+        },
+        {
+          "en": "Are the bottles in the fridge?",
+          "zh": "瓶子在冰箱里吗？"
+        },
+        {
+          "en": "No, they are on the floor.",
+          "zh": "不，它们在地板上。"
+        },
+        {
+          "en": "Where are the children?",
+          "zh": "孩子们在哪里？"
+        },
+        {
+          "en": "They are in the living room.",
+          "zh": "他们在客厅里。"
+        },
+        {
+          "en": "The clothes are on the bed.",
+          "zh": "衣服在床上。"
+        },
+        {
+          "en": "Put them in the box.",
+          "zh": "把它们放进盒子里。"
+        }
+      ]
+    },
+    {
+      "id": 29,
+      "title": "主题：Come in, Amy. 祈使句 + 关门开窗",
+      "words": [
+        {
+          "word": "come in",
+          "ipa": "/kʌm ɪn/",
+          "meaning": "进来",
+          "example": "Come in, please. 请进来。"
+        },
+        {
+          "word": "shut",
+          "ipa": "/ʃʌt/",
+          "meaning": "关上",
+          "example": "Shut the door. 关上门。"
+        },
+        {
+          "word": "open",
+          "ipa": "/ˈəʊpən/",
+          "meaning": "打开",
+          "example": "Open the window. 打开窗户。"
+        },
+        {
+          "word": "turn on",
+          "ipa": "/tɜːn ɒn/",
+          "meaning": "打开（电器）",
+          "example": "Turn on the light. 打开灯。"
+        },
+        {
+          "word": "turn off",
+          "ipa": "/tɜːn ɒf/",
+          "meaning": "关闭（电器）",
+          "example": "Turn off the TV. 关掉电视。"
+        },
+        {
+          "word": "air",
+          "ipa": "/eə/",
+          "meaning": "空气",
+          "example": "Fresh air is good. 新鲜空气很好。"
+        },
+        {
+          "word": "tidy",
+          "ipa": "/ˈtaɪdi/",
+          "meaning": "整洁的；整理",
+          "example": "Tidy your room. 整理你的房间。"
+        },
+        {
+          "word": "clean (动词)",
+          "ipa": "/kliːn/",
+          "meaning": "打扫",
+          "example": "Clean the kitchen. 打扫厨房。"
+        },
+        {
+          "word": "empty (动词)",
+          "ipa": "/ˈempti/",
+          "meaning": "倒空",
+          "example": "Empty the box. 把盒子倒空。"
+        },
+        {
+          "word": "read",
+          "ipa": "/riːd/",
+          "meaning": "读",
+          "example": "Read this book. 读这本书。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "Come in, please.",
+          "zh": "请进来。"
+        },
+        {
+          "en": "Shut the door, please.",
+          "zh": "请关上门。"
+        },
+        {
+          "en": "Open the window.",
+          "zh": "打开窗户。"
+        },
+        {
+          "en": "Turn on the light.",
+          "zh": "打开灯。"
+        },
+        {
+          "en": "Turn off the television.",
+          "zh": "关掉电视。"
+        },
+        {
+          "en": "Air the room.",
+          "zh": "给房间通风。"
+        },
+        {
+          "en": "Tidy the living room.",
+          "zh": "整理客厅。"
+        },
+        {
+          "en": "Clean the floor.",
+          "zh": "清洁地板。"
+        },
+        {
+          "en": "Empty the cupboard.",
+          "zh": "把橱柜清空。"
+        },
+        {
+          "en": "Read the newspaper.",
+          "zh": "读报纸。"
+        }
+      ]
+    },
+    {
+      "id": 30,
+      "title": "主题：What must I do? must 必须",
+      "words": [
+        {
+          "word": "must",
+          "ipa": "/mʌst/",
+          "meaning": "必须",
+          "example": "I must go now. 我现在必须走了。"
+        },
+        {
+          "word": "mustn't",
+          "ipa": "/ˈmʌsnt/",
+          "meaning": "不准；禁止",
+          "example": "You mustn't smoke here. 你不准在这里抽烟。"
+        },
+        {
+          "word": "smoke",
+          "ipa": "/sməʊk/",
+          "meaning": "抽烟",
+          "example": "Do not smoke. 不要抽烟。"
+        },
+        {
+          "word": "wait",
+          "ipa": "/weɪt/",
+          "meaning": "等待",
+          "example": "Wait here, please. 请在这里等。"
+        },
+        {
+          "word": "hurry",
+          "ipa": "/ˈhʌri/",
+          "meaning": "匆忙；快点",
+          "example": "Hurry up! 快点！"
+        },
+        {
+          "word": "late",
+          "ipa": "/leɪt/",
+          "meaning": "迟到的",
+          "example": "Do not be late. 不要迟到。"
+        },
+        {
+          "word": "careful",
+          "ipa": "/ˈkeəfl/",
+          "meaning": "小心的",
+          "example": "Be careful! 小心！"
+        },
+        {
+          "word": "quiet",
+          "ipa": "/ˈkwaɪət/",
+          "meaning": "安静的",
+          "example": "Be quiet, please. 请安静。"
+        },
+        {
+          "word": "study",
+          "ipa": "/ˈstʌdi/",
+          "meaning": "学习",
+          "example": "I study English daily. 我每天学英语。"
+        },
+        {
+          "word": "practice",
+          "ipa": "/ˈpræktɪs/",
+          "meaning": "练习",
+          "example": "Practice speaking. 练习口语。"
+        }
+      ],
+      "sentences": [
+        {
+          "en": "What must I do?",
+          "zh": "我必须做什么？"
+        },
+        {
+          "en": "You must shut the door.",
+          "zh": "你必须关上门。"
+        },
+        {
+          "en": "You mustn't open it.",
+          "zh": "你不准打开它。"
+        },
+        {
+          "en": "I must go now.",
+          "zh": "我现在必须走了。"
+        },
+        {
+          "en": "Must I wait here?",
+          "zh": "我必须在这里等吗？"
+        },
+        {
+          "en": "Yes, you must.",
+          "zh": "是的，你必须。"
+        },
+        {
+          "en": "You must be careful.",
+          "zh": "你必须小心。"
+        },
+        {
+          "en": "We must study English every day.",
+          "zh": "我们必须每天学英语。"
+        },
+        {
+          "en": "You mustn't be late.",
+          "zh": "你不准迟到。"
+        },
+        {
+          "en": "Hurry up! We must go.",
+          "zh": "快点！我们必须走了。"
+        }
+      ]
+    }
+  ]
+}

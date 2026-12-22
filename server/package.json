@@ -1,0 +1,1 @@
+{"description":"Zero-dependency sync service for the English IPA app (progress, lessons, audio).","engines":{"node":">=18"},"main":"server.js","name":"english-ipa-server","private":true,"scripts":{"start":"node server.js"},"version":"1.0.0"}

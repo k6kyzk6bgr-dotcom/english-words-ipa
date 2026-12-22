@@ -1,0 +1,4 @@
+data/progress.json
+data/progress.json.tmp
+.env
+*.log

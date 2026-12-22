@@ -1,0 +1,688 @@
+{
+  "voice": "piper en_GB-jenny_dioco-medium (en-GB)",
+  "format": "mp3 64kbps mono 22050Hz",
+  "lessons": {
+    "10": [
+      {
+        "word": "look",
+        "spoken": "look",
+        "file": "look.mp3",
+        "bytes": 3805
+      },
+      {
+        "word": "fat",
+        "spoken": "fat",
+        "file": "fat.mp3",
+        "bytes": 4641
+      },
+      {
+        "word": "thin",
+        "spoken": "thin",
+        "file": "thin.mp3",
+        "bytes": 4014
+      },
+      {
+        "word": "tall",
+        "spoken": "tall",
+        "file": "tall.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "short",
+        "spoken": "short",
+        "file": "short.mp3",
+        "bytes": 6313
+      },
+      {
+        "word": "dirty",
+        "spoken": "dirty",
+        "file": "dirty.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "clean",
+        "spoken": "clean",
+        "file": "clean.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "hot",
+        "spoken": "hot",
+        "file": "hot.mp3",
+        "bytes": 4223
+      },
+      {
+        "word": "cold",
+        "spoken": "cold",
+        "file": "cold.mp3",
+        "bytes": 5059
+      },
+      {
+        "word": "old",
+        "spoken": "old",
+        "file": "old.mp3",
+        "bytes": 5477
+      }
+    ],
+    "11": [
+      {
+        "word": "shirt",
+        "spoken": "shirt",
+        "file": "shirt.mp3",
+        "bytes": 5268
+      },
+      {
+        "word": "blouse",
+        "spoken": "blouse",
+        "file": "blouse.mp3",
+        "bytes": 6104
+      },
+      {
+        "word": "tie",
+        "spoken": "tie",
+        "file": "tie.mp3",
+        "bytes": 4223
+      },
+      {
+        "word": "whose",
+        "spoken": "whose",
+        "file": "whose.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "brother",
+        "spoken": "brother",
+        "file": "brother.mp3",
+        "bytes": 4641
+      },
+      {
+        "word": "father",
+        "spoken": "father",
+        "file": "father.mp3",
+        "bytes": 4641
+      },
+      {
+        "word": "mother",
+        "spoken": "mother",
+        "file": "mother.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "sister",
+        "spoken": "sister",
+        "file": "sister.mp3",
+        "bytes": 6313
+      },
+      {
+        "word": "family",
+        "spoken": "family",
+        "file": "family.mp3",
+        "bytes": 5059
+      },
+      {
+        "word": "friend",
+        "spoken": "friend",
+        "file": "friend.mp3",
+        "bytes": 5686
+      }
+    ],
+    "12": [
+      {
+        "word": "mine",
+        "spoken": "mine",
+        "file": "mine.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "yours",
+        "spoken": "yours",
+        "file": "yours.mp3",
+        "bytes": 5895
+      },
+      {
+        "word": "hers",
+        "spoken": "hers",
+        "file": "hers.mp3",
+        "bytes": 5268
+      },
+      {
+        "word": "ours",
+        "spoken": "ours",
+        "file": "ours.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "theirs",
+        "spoken": "theirs",
+        "file": "theirs.mp3",
+        "bytes": 5895
+      },
+      {
+        "word": "suitcase",
+        "spoken": "suitcase",
+        "file": "suitcase.mp3",
+        "bytes": 6940
+      },
+      {
+        "word": "heavy",
+        "spoken": "heavy",
+        "file": "heavy.mp3",
+        "bytes": 5268
+      },
+      {
+        "word": "light",
+        "spoken": "light",
+        "file": "light.mp3",
+        "bytes": 5268
+      },
+      {
+        "word": "big",
+        "spoken": "big",
+        "file": "big.mp3",
+        "bytes": 4014
+      },
+      {
+        "word": "small",
+        "spoken": "small",
+        "file": "small.mp3",
+        "bytes": 4850
+      }
+    ],
+    "13": [
+      {
+        "word": "colour",
+        "spoken": "colour",
+        "file": "colour.mp3",
+        "bytes": 4014
+      },
+      {
+        "word": "green",
+        "spoken": "green",
+        "file": "green.mp3",
+        "bytes": 4641
+      },
+      {
+        "word": "red",
+        "spoken": "red",
+        "file": "red.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "blue",
+        "spoken": "blue",
+        "file": "blue.mp3",
+        "bytes": 4641
+      },
+      {
+        "word": "yellow",
+        "spoken": "yellow",
+        "file": "yellow.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "black",
+        "spoken": "black",
+        "file": "black.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "white",
+        "spoken": "white",
+        "file": "white.mp3",
+        "bytes": 5059
+      },
+      {
+        "word": "brown",
+        "spoken": "brown",
+        "file": "brown.mp3",
+        "bytes": 5059
+      },
+      {
+        "word": "grey",
+        "spoken": "grey",
+        "file": "grey.mp3",
+        "bytes": 4641
+      },
+      {
+        "word": "pink",
+        "spoken": "pink",
+        "file": "pink.mp3",
+        "bytes": 3805
+      }
+    ],
+    "14": [
+      {
+        "word": "hat",
+        "spoken": "hat",
+        "file": "hat.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "shoes",
+        "spoken": "shoes",
+        "file": "shoes.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "socks",
+        "spoken": "socks",
+        "file": "socks.mp3",
+        "bytes": 5477
+      },
+      {
+        "word": "trousers",
+        "spoken": "trousers",
+        "file": "trousers.mp3",
+        "bytes": 6313
+      },
+      {
+        "word": "jacket",
+        "spoken": "jacket",
+        "file": "jacket.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "sweater",
+        "spoken": "sweater",
+        "file": "sweater.mp3",
+        "bytes": 6104
+      },
+      {
+        "word": "scarf",
+        "spoken": "scarf",
+        "file": "scarf.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "gloves",
+        "spoken": "gloves",
+        "file": "gloves.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "same",
+        "spoken": "same",
+        "file": "same.mp3",
+        "bytes": 4641
+      },
+      {
+        "word": "different",
+        "spoken": "different",
+        "file": "different.mp3",
+        "bytes": 5895
+      }
+    ],
+    "15": [
+      {
+        "word": "passport",
+        "spoken": "passport",
+        "file": "passport.mp3",
+        "bytes": 7149
+      },
+      {
+        "word": "customs",
+        "spoken": "customs",
+        "file": "customs.mp3",
+        "bytes": 6104
+      },
+      {
+        "word": "officer",
+        "spoken": "officer",
+        "file": "officer.mp3",
+        "bytes": 6522
+      },
+      {
+        "word": "tourist",
+        "spoken": "tourist",
+        "file": "tourist.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "friend",
+        "spoken": "friend",
+        "file": "friend.mp3",
+        "bytes": 5895
+      },
+      {
+        "word": "young",
+        "spoken": "young",
+        "file": "young.mp3",
+        "bytes": 4014
+      },
+      {
+        "word": "old",
+        "spoken": "old",
+        "file": "old.mp3",
+        "bytes": 5477
+      },
+      {
+        "word": "busy",
+        "spoken": "busy",
+        "file": "busy.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "lazy",
+        "spoken": "lazy",
+        "file": "lazy.mp3",
+        "bytes": 6313
+      },
+      {
+        "word": "polite",
+        "spoken": "polite",
+        "file": "polite.mp3",
+        "bytes": 5686
+      }
+    ],
+    "16": [
+      {
+        "word": "tired",
+        "spoken": "tired",
+        "file": "tired.mp3",
+        "bytes": 5268
+      },
+      {
+        "word": "thirsty",
+        "spoken": "thirsty",
+        "file": "thirsty.mp3",
+        "bytes": 5895
+      },
+      {
+        "word": "hungry",
+        "spoken": "hungry",
+        "file": "hungry.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "happy",
+        "spoken": "happy",
+        "file": "happy.mp3",
+        "bytes": 4641
+      },
+      {
+        "word": "sad",
+        "spoken": "sad",
+        "file": "sad.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "angry",
+        "spoken": "angry",
+        "file": "angry.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "ready",
+        "spoken": "ready",
+        "file": "ready.mp3",
+        "bytes": 5895
+      },
+      {
+        "word": "late",
+        "spoken": "late",
+        "file": "late.mp3",
+        "bytes": 5477
+      },
+      {
+        "word": "early",
+        "spoken": "early",
+        "file": "early.mp3",
+        "bytes": 5059
+      },
+      {
+        "word": "free",
+        "spoken": "free",
+        "file": "free.mp3",
+        "bytes": 4223
+      }
+    ],
+    "17": [
+      {
+        "word": "employee",
+        "spoken": "employee",
+        "file": "employee.mp3",
+        "bytes": 6522
+      },
+      {
+        "word": "employer",
+        "spoken": "employer",
+        "file": "employer.mp3",
+        "bytes": 6522
+      },
+      {
+        "word": "hard-working",
+        "spoken": "hard-working",
+        "file": "hard-working.mp3",
+        "bytes": 7567
+      },
+      {
+        "word": "sales rep",
+        "spoken": "sales rep",
+        "file": "sales-rep.mp3",
+        "bytes": 6940
+      },
+      {
+        "word": "assistant",
+        "spoken": "assistant",
+        "file": "assistant.mp3",
+        "bytes": 7149
+      },
+      {
+        "word": "manager",
+        "spoken": "manager",
+        "file": "manager.mp3",
+        "bytes": 6104
+      },
+      {
+        "word": "company",
+        "spoken": "company",
+        "file": "company.mp3",
+        "bytes": 5268
+      },
+      {
+        "word": "work",
+        "spoken": "work",
+        "file": "work.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "sell",
+        "spoken": "sell",
+        "file": "sell.mp3",
+        "bytes": 4014
+      },
+      {
+        "word": "help",
+        "spoken": "help",
+        "file": "help.mp3",
+        "bytes": 3805
+      }
+    ],
+    "18": [
+      {
+        "word": "they",
+        "spoken": "they",
+        "file": "they.mp3",
+        "bytes": 4223
+      },
+      {
+        "word": "their",
+        "spoken": "their",
+        "file": "their.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "we",
+        "spoken": "we",
+        "file": "we.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "our",
+        "spoken": "our",
+        "file": "our.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "you (复数)",
+        "spoken": "you",
+        "file": "you.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "farmers",
+        "spoken": "farmers",
+        "file": "farmers.mp3",
+        "bytes": 6731
+      },
+      {
+        "word": "drivers",
+        "spoken": "drivers",
+        "file": "drivers.mp3",
+        "bytes": 6731
+      },
+      {
+        "word": "teachers",
+        "spoken": "teachers",
+        "file": "teachers.mp3",
+        "bytes": 6104
+      },
+      {
+        "word": "nurses",
+        "spoken": "nurses",
+        "file": "nurses.mp3",
+        "bytes": 6104
+      },
+      {
+        "word": "cooks",
+        "spoken": "cooks",
+        "file": "cooks.mp3",
+        "bytes": 4850
+      }
+    ],
+    "19": [
+      {
+        "word": "matter",
+        "spoken": "matter",
+        "file": "matter.mp3",
+        "bytes": 6104
+      },
+      {
+        "word": "children",
+        "spoken": "children",
+        "file": "children.mp3",
+        "bytes": 5059
+      },
+      {
+        "word": "thirsty",
+        "spoken": "thirsty",
+        "file": "thirsty.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "tired",
+        "spoken": "tired",
+        "file": "tired.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "sit down",
+        "spoken": "sit down",
+        "file": "sit-down.mp3",
+        "bytes": 6940
+      },
+      {
+        "word": "drink",
+        "spoken": "drink",
+        "file": "drink.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "water",
+        "spoken": "water",
+        "file": "water.mp3",
+        "bytes": 5477
+      },
+      {
+        "word": "tea",
+        "spoken": "tea",
+        "file": "tea.mp3",
+        "bytes": 4641
+      },
+      {
+        "word": "coffee",
+        "spoken": "coffee",
+        "file": "coffee.mp3",
+        "bytes": 5686
+      },
+      {
+        "word": "milk",
+        "spoken": "milk",
+        "file": "milk.mp3",
+        "bytes": 4641
+      }
+    ],
+    "20": [
+      {
+        "word": "them",
+        "spoken": "them",
+        "file": "them.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "us",
+        "spoken": "us",
+        "file": "us.mp3",
+        "bytes": 4223
+      },
+      {
+        "word": "him",
+        "spoken": "him",
+        "file": "him.mp3",
+        "bytes": 3805
+      },
+      {
+        "word": "her (宾格)",
+        "spoken": "her",
+        "file": "her.mp3",
+        "bytes": 4014
+      },
+      {
+        "word": "big",
+        "spoken": "big",
+        "file": "big.mp3",
+        "bytes": 4014
+      },
+      {
+        "word": "small",
+        "spoken": "small",
+        "file": "small.mp3",
+        "bytes": 5477
+      },
+      {
+        "word": "open",
+        "spoken": "open",
+        "file": "open.mp3",
+        "bytes": 4850
+      },
+      {
+        "word": "shut",
+        "spoken": "shut",
+        "file": "shut.mp3",
+        "bytes": 4014
+      },
+      {
+        "word": "heavy",
+        "spoken": "heavy",
+        "file": "heavy.mp3",
+        "bytes": 4432
+      },
+      {
+        "word": "light",
+        "spoken": "light",
+        "file": "light.mp3",
+        "bytes": 5059
+      }
+    ]
+  }
+}

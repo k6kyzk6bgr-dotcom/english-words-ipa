@@ -22,6 +22,54 @@ final class AppStore: ObservableObject {
         themeName = UserDefaults.standard.string(forKey: "themeName") ?? AppTheme.sky.rawValue
         loadLessons()
         loadProgress()
+        checkCloudUpdates()
+    }
+
+    /// 云端更新清单：词库/音频模板/主题/公告改云端即可，App 启动自动检查，
+    /// 无需重装 IPA。清单在仓库 cloud/manifest.json，version 递增触发应用。
+    static let cloudManifestURL =
+        "https://raw.githubusercontent.com/k6kyzk6bgr-dotcom/english-words-ipa/main/cloud/manifest.json"
+    static let defaultLessonsURL =
+        "https://raw.githubusercontent.com/k6kyzk6bgr-dotcom/english-words-ipa/main/data/lessons.json"
+
+    private struct CloudManifest: Decodable {
+        var version: Int
+        var lessonsURL: String?
+        var audioURLTemplate: String?
+        var theme: String?
+        var announcement: String?
+    }
+
+    func checkCloudUpdates() {
+        guard let url = URL(string: AppStore.cloudManifestURL) else { return }
+        var request = URLRequest(url: url)
+        request.cachePolicy = .reloadIgnoringLocalCacheData
+        URLSession.shared.dataTask(with: request) { [weak self] data, response, _ in
+            guard let self = self, let data = data,
+                  let http = response as? HTTPURLResponse, http.statusCode == 200,
+                  let manifest = try? JSONDecoder().decode(CloudManifest.self, from: data)
+            else { return }
+            DispatchQueue.main.async {
+                let applied = UserDefaults.standard.integer(forKey: "cloudManifestVersion")
+                if let template = manifest.audioURLTemplate, !template.isEmpty {
+                    UserDefaults.standard.set(template, forKey: "audioURLTemplate")
+                }
+                if let theme = manifest.theme, !theme.isEmpty,
+                   AppTheme(rawValue: theme) != nil {
+                    self.themeName = theme
+                }
+                if let note = manifest.announcement, !note.isEmpty {
+                    self.statusMessage = note
+                }
+                if manifest.version > applied {
+                    UserDefaults.standard.set(manifest.version, forKey: "cloudManifestVersion")
+                    if let lessons = manifest.lessonsURL, !lessons.isEmpty {
+                        UserDefaults.standard.set(lessons, forKey: "lessonsURL")
+                    }
+                    self.refreshLessonsFromCloud()
+                }
+            }
+        }.resume()
     }
 
     // MARK: - Lessons
@@ -55,8 +103,7 @@ final class AppStore: ObservableObject {
         } else if !base.isEmpty {
             urlString = base.trimmingCharacters(in: CharacterSet(charactersIn: "/")) + "/api/lessons"
         } else {
-            statusMessage = "未配置词库 URL / 服务器地址，使用内置词库"
-            return
+            urlString = AppStore.defaultLessonsURL
         }
         guard let url = URL(string: urlString) else {
             statusMessage = "词库 URL 无效"

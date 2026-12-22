@@ -18,3 +18,11 @@ App 设置里填服务器地址+密钥后开启同步；服务器在 server/（�
 
 ## 功能
 第10课起步按课背10词、卡片滑动、三标记、遗忘曲线、听力模式、错词本、拼写可选、跟读本地打分、六色主题（天空蓝默认）、云端词库/音频缓存（预下10课/保留5课/错词永久）。
+
+## 云端更新（只装一次，之后尽量云端）
+App 启动自动检查仓库 `cloud/manifest.json`（version 递增触发）：
+- 词库：manifest.lessonsURL（默认 data/lessons.json）自动拉取缓存，离线用缓存/内置
+- 音频：manifest.audioURLTemplate（{word}/{lesson} 占位）下发后自动缓存；内置真人录音优先
+- 界面：manifest.theme（sky/pink/cyan/purple/green/orange）、announcement 公告
+改词库/音频/主题只需改仓库云端文件并递增 version，不用重装 IPA。
+只有改 Swift 功能代码才需要重新编译安装。仓库需保持公开，云端拉取才可用；转私有则云端更新失效、内置功能不受影响。
